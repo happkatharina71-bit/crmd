@@ -1,0 +1,771 @@
+run_id,position,url,themensetzung,bildbindung,text_protagonisten,text_geschlecht,text_geschlecht_quelle,text_alter
+2026-10-21-07-35,1,https://web.de/magazine/wissen/klima/bericht-offenbart-klima-versagen-land-traegt-hauptschuld-42858322,aktuell,frei,-,-,-,-
+2026-10-21-07-35,2,https://web.de/magazine/wirtschaft/hoehere-steuer-gilt-versehen-42858002,aktuell,naheliegend,Finanzministerium,-,-,-
+2026-10-21-07-35,3,https://web.de/magazine/politik/inland/lage-rhein-bleibt-kritisch-42856020,aktuell,naheliegend,-,-,-,-
+2026-10-21-07-35,4,https://web.de/magazine/sport/fussball/champions-league/bvb-profis-verlassen-fluchtartig-ungeduscht-stadion-baku-42858032,aktuell,naheliegend,BVB-Profis,m,text,-
+2026-10-21-07-35,5,https://web.de/magazine/sport/langjaehriger-zdf-sportreporter-michael-pfeffer-toedlich-verunglueckt-42858550,aktuell,zwingend,Michael Pfeffer,m,text,alt
+2026-10-21-11-04,1,https://web.de/magazine/unterhaltung/tv-shows/medienethiker-reality-tv-tabubruch-weit-42856896,gesetzt,frei,-,-,-,-
+2026-10-21-11-04,2,https://web.de/magazine/politik/haende-natur-millionen-unterschriften-eu-reform-42857938,aktuell,naheliegend,EU,-,-,-
+2026-10-21-11-04,3,https://web.de/magazine/panorama/verbrechen-vermisste/eu-ermittelt-bookingcom-42859492,aktuell,naheliegend,Booking.com,-,-,-
+2026-10-21-11-04,4,https://web.de/magazine/sport/fussball/champions-league/kimmich-fehlt-bayern-champions-league-42859326,aktuell,zwingend,Kimmich,m,bild,-
+2026-10-21-11-04,5,https://web.de/magazine/sport/fussball/international/entscheidung-ballon-dor-gewinnen-42858842,aktuell,naheliegend,-,-,-,-
+2026-10-21-15-06,1,https://web.de/magazine/digital/kritische-sicherheitsluecke-bedroht-millionen-websites-weltweit-42860068,aktuell,frei,-,-,-,-
+2026-10-21-15-06,2,https://web.de/magazine/politik/russland-krieg-ukraine/stunden-putin-tisch-42858020,aktuell,zwingend,Putin,m,bild,-
+2026-10-21-15-06,3,https://web.de/magazine/politik/us-politik/trump-ueberrascht-umbau-plan-weisse-haus-42859282,aktuell,zwingend,Trump,m,bild,-
+2026-10-21-15-06,4,https://web.de/magazine/gesundheit/82-jaehriger-gesund-ernaehren-gestorben-42856486,gesetzt,frei,82-Jähriger,m,text,alt
+2026-10-21-15-06,5,https://web.de/magazine/unterhaltung/adel/britische-royals/staatsbankett-windsor-prinzessin-kate-blickfang-abends-42858728,aktuell,zwingend,Prinzessin Kate,w,text,-
+2026-10-21-19-14,1,https://web.de/magazine/digital/kritische-sicherheitsluecke-bedroht-millionen-websites-weltweit-42860068,aktuell,frei,-,-,-,-
+2026-10-21-19-14,2,https://web.de/magazine/sport/fussball/champions-league/hiobsbotschaft-arsenal-minuten-topspiel-bayern-42861488,aktuell,naheliegend,"Arsenal, Bayern",-,-,-
+2026-10-21-19-14,3,https://web.de/magazine/politik/inland/alice-schwarzer-stellt-emma-rechnet-kritikerinnen-42860808,aktuell,zwingend,Alice Schwarzer,w,text,-
+2026-10-21-19-14,4,https://web.de/magazine/politik/inland/afd-eu-komplett-umbauen-42861490,aktuell,naheliegend,"AfD, Le Pen",w,bekannt,-
+2026-10-21-19-14,5,https://web.de/magazine/ratgeber/finanzen-verbraucher/google-play-store-hunderttausende-fallen-fake-whatsapp-rein-42670410,aktuell,frei,-,-,-,-
+2026-10-22-05-13,1,https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-status-quo-frontlinie-einverstanden-42861776,aktuell,zwingend,Selenskyj,m,bild,-
+2026-10-22-05-13,2,https://web.de/magazine/politik/inland/soeder-plant-drastischen-schritt-berlin-sachsen-anhalt-42862286,aktuell,zwingend,Söder,m,bild,-
+2026-10-22-05-13,3,https://web.de/magazine/sport/fussball/champions-league/bitter-bayern-reicht-arsenal-remis-42861806,aktuell,naheliegend,Bayern,-,-,-
+2026-10-22-05-13,4,https://web.de/magazine/unterhaltung/tv-shows/the-masked-singer/vincent-gross-gewinnt-the-masked-singer-42861916,aktuell,naheliegend,Schweizer Schlagersänger,m,text,-
+2026-10-22-05-13,5,https://web.de/magazine/panorama/aus-aller-welt/aerzte-update-krebserkrankung-papstes-42861730,aktuell,zwingend,Papst,m,text,alt
+2026-10-22-08-13,1,https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-status-quo-frontlinie-einverstanden-42861776,aktuell,zwingend,Selenskyj,m,bild,-
+2026-10-22-08-13,2,https://web.de/magazine/politik/inland/soeder-plant-drastischen-schritt-berlin-sachsen-anhalt-42862286,aktuell,zwingend,Söder,m,bild,-
+2026-10-22-08-13,3,https://web.de/magazine/politik/us-politik/bush-bruder-bricht-jahrelanger-familientradition-42862482,aktuell,zwingend,Bush-Bruder,m,text,-
+2026-10-22-08-13,4,https://web.de/magazine/sport/fussball/champions-league/verstanden-klopp-bayern-verbluefft-42862454,aktuell,zwingend,Klopp,m,bild,-
+2026-10-22-08-13,5,https://web.de/magazine/unterhaltung/tv-shows/the-masked-singer/vincent-gross-gewinnt-the-masked-singer-42861916,aktuell,naheliegend,Schweizer Schlagersänger,m,text,-
+2026-10-22-11-22,1,https://web.de/magazine/politik/inland/details-afd-leaks-42862522,aktuell,naheliegend,AfD,-,-,-
+2026-10-22-11-22,2,https://web.de/magazine/ratgeber/finanzen-verbraucher/vorsicht-betrug-gefaelschte-amazon-mails-umlauf-42670410,aktuell,frei,-,-,-,-
+2026-10-22-11-22,3,https://web.de/magazine/panorama/wetter/sturmtief-austen-erreicht-deutschland-regionen-trifft-hart-42862466,aktuell,frei,-,-,-,-
+2026-10-22-11-22,4,https://web.de/magazine/ratgeber/haus-garten/wanzenarten-deutschland-vormarsch-erkennt-42858976,gesetzt,frei,-,-,-,-
+2026-10-22-11-22,5,https://web.de/magazine/unterhaltung/stars/spiel-mitspielen-raus-42858544,gesetzt,zwingend,Carolin Kebekus,w,text,-
+2026-10-22-15-14,1,https://web.de/magazine/politik/afrika-droht-naechste-krieg-folgen-europa-42859858,aktuell,naheliegend,-,-,-,-
+2026-10-22-15-14,2,https://web.de/magazine/politik/inland/betrug-gesundheitswesen-kassen-aufklaerung-42864856,aktuell,frei,Kassen,-,-,-
+2026-10-22-15-14,3,https://web.de/magazine/politik/russland-krieg-ukraine/tschechiens-praesident-pavel-putin-isoliert-falsch-informiert-42863862,aktuell,zwingend,"Pavel, Putin",m,bekannt,-
+2026-10-22-15-14,4,https://web.de/magazine/gesundheit/shamonda-virus-erstmals-menschen-nachgewiesen-42864408,aktuell,frei,-,-,-,-
+2026-10-22-15-14,5,https://web.de/magazine/unterhaltung/stars/iron-maiden-drummer-nicko-mcbrain-lehnt-golfrunde-donald-trump-42863988,aktuell,zwingend,"Iron-Maiden-Drummer, Trump",m,text,-
+2026-10-22-19-13,1,https://web.de/magazine/politik/wahlen/blaue-welle-trump-drastische-folgen-42862796,aktuell,naheliegend,Trump,m,bekannt,-
+2026-10-22-19-13,2,https://web.de/magazine/wissen/natur-umwelt/96-prozent-korallenriffe-weltweit-absterben-bedroht-42864220,aktuell,frei,-,-,-,-
+2026-10-22-19-13,3,https://web.de/magazine/politik/inland/betrug-gesundheitswesen-kassen-aufklaerung-42864856,aktuell,frei,Kassen,-,-,-
+2026-10-22-19-13,4,https://web.de/magazine/sport/fussball/europa-league/tsg-hoffenheim-olympique-lyon-41831922,aktuell,naheliegend,"Hoffenheim, Lyon",-,-,-
+2026-10-22-19-13,5,https://web.de/magazine/reise/weihnachtsmaerkte-oeffnen-oktober-tore-42863898,gesetzt,frei,-,-,-,-
+2026-10-23-05-13,1,https://web.de/magazine/politik/us-politik/republikaner-kritisieren-video-ramaswamy-gegnerin-blossstellt-42865834,aktuell,zwingend,"Republikaner (""er""), Gegnerin",gemischt,text,-
+2026-10-23-05-13,2,https://web.de/magazine/politik/politische-talkshows/geschickt-laschet-kritisiert-selenskyj-42866232,aktuell,zwingend,"Laschet, Selenskyj",m,bild,-
+2026-10-23-05-13,3,https://web.de/magazine/wissen/klima/studie-zeigt-laender-klimaschutz-profitieren--42860214,gesetzt,frei,-,-,-,-
+2026-10-23-05-13,4,https://web.de/magazine/sport/fussball/champions-league/oliver-kahn-kritisiert-klopp-kollegialitaet-42866260,aktuell,zwingend,"Kahn, Klopp, Söder",m,bild,-
+2026-10-23-05-13,5,https://web.de/magazine/unterhaltung/stars/trauer-top-gun-star-tom-skerritt-42865768,aktuell,zwingend,Tom Skerritt,m,bild,alt
+2026-10-23-08-13,1,https://web.de/magazine/politik/wahlen/latinos-kehren-republikanern-kongresswahlen-massenhaft-ruecken-42862752,aktuell,naheliegend,Latinos,-,-,-
+2026-10-23-08-13,2,https://web.de/magazine/politik/politische-talkshows/markus-lanz-wirtschaft-dramatisch-lage-dramatisch-42866336,aktuell,naheliegend,-,-,-,-
+2026-10-23-08-13,3,https://web.de/magazine/sport/fussball/champions-league/louis-van-gaal-zerlegt-champions-league-hinz-kunz-mitmachen-42866994,aktuell,zwingend,Louis van Gaal,m,bild,-
+2026-10-23-08-13,4,https://web.de/magazine/unterhaltung/stars/felix-neureuther-wuerden-42863840,gesetzt,zwingend,"Felix Neureuther, Frau",gemischt,text,-
+2026-10-23-08-13,5,https://web.de/magazine/wissen/natur-umwelt/siena-drone-photo-award-drohnenaufnahmen-staunen-zweimal-hinsehen-42855064,gesetzt,frei,-,-,-,-
+2026-10-23-11-18,1,https://web.de/magazine/unterhaltung/filme-serien-kino/johannes-hegemann-unangenehmer-queer-lebende-menschen-42864644,gesetzt,zwingend,"""Olivia""-Hauptdarsteller",m,text,-
+2026-10-23-11-18,2,https://web.de/magazine/politik/iran-kuendigt-vater-bomben-42867436,aktuell,naheliegend,Iran,-,-,-
+2026-10-23-11-18,3,https://web.de/magazine/wissen/psychologie/patienten-sterben-regeln-assistierten-suizid-42866596,gesetzt,frei,Medizinethiker,m,text,-
+2026-10-23-11-18,4,https://web.de/magazine/panorama/verbrechen-vermisste/marburg-19-stichen-getoetet-verdaechtiger-polen-gefasst-42867430,aktuell,naheliegend,"Frau, Verdächtiger",gemischt,text,-
+2026-10-23-11-18,5,https://web.de/magazine/sport/nfl/nfl-klub-loest-logo-nazi-vergleiche-42867276,aktuell,naheliegend,NFL-Klub,-,-,-
+2026-10-23-15-07,1,https://web.de/magazine/unterhaltung/filme-serien-kino/johannes-hegemann-unangenehmer-queer-lebende-menschen-42864644,gesetzt,zwingend,"""Olivia""-Hauptdarsteller",m,text,-
+2026-10-23-15-07,2,https://web.de/magazine/politik/russische-bots-heizten-offenbar-proteste-frankreich-42867848,aktuell,naheliegend,-,-,-,-
+2026-10-23-15-07,3,https://web.de/magazine/wissen/wissenschaft-technik/zaehlt-genetischen-hochrisikogruppe-voellig-okay-42867464,gesetzt,frei,-,-,-,-
+2026-10-23-15-07,4,https://web.de/magazine/ratgeber/finanzen-verbraucher/betrueger-raeumen-qr-codes-konten-opfer-42670410,gesetzt,frei,Betrüger,-,-,-
+2026-10-23-15-07,5,https://web.de/magazine/sport/fussball/bundesliga/bvb-belohnt-fans-handyverzicht-haetten-paar-ideen-42866516,gesetzt,naheliegend,BVB-Fans,-,-,-
+2026-10-23-19-13,1,https://web.de/magazine/politik/inland/bundespraesidentin-spricht-aigner-ziert-42868308,aktuell,zwingend,Aigner,w,text,-
+2026-10-23-19-13,2,https://web.de/magazine/wissen/wissenschaft-technik/impfung-sterberisiko-schwarzem-hautkrebs-deutlich-42868388,gesetzt,frei,-,-,-,-
+2026-10-23-19-13,3,https://web.de/magazine/sport/fussball/bundesliga/bayern-trainer-kompany-krankenhaus-42869838,aktuell,zwingend,Kompany,m,bild,-
+2026-10-23-19-13,4,https://web.de/magazine/sport/fussball/bundesliga/bundesliga-live-ticker-stuttgart-gladbach-41292002,aktuell,naheliegend,"Gladbach, Stuttgart",-,-,-
+2026-10-23-19-13,5,https://web.de/magazine/panorama/wetter/herbststurm-legt-los-schwerverletzte-probleme-bahn-42867554,aktuell,frei,-,-,-,-
+2026-10-24-05-13,1,https://web.de/magazine/wissen/klima/klimawandel-beginnende-eiszeit-gestoppt-42868114,gesetzt,frei,-,-,-,-
+2026-10-24-05-13,2,https://web.de/magazine/politik/inland/bundespraesidentin-spricht-aigner-ziert-42868308,aktuell,zwingend,Aigner,w,text,-
+2026-10-24-05-13,3,https://web.de/magazine/panorama/verbrechen-vermisste/macron-nennt-schussangriff-paris-rassistischen-terroranschlag-42870258,aktuell,zwingend,Macron,m,bild,-
+2026-10-24-05-13,4,https://web.de/magazine/sport/fussball/bundesliga/grosse-anteilnahme-zusammenbruch-bayern-trainer-kompany-42870386,aktuell,zwingend,Kompany,m,bild,-
+2026-10-24-05-13,5,https://web.de/magazine/panorama/aus-aller-welt/haribo-gewinn-deutscher-insel-kanada-loswerden-42867618,gesetzt,naheliegend,"Gewinner (""Er"")",m,text,-
+2026-10-24-08-13,1,https://web.de/magazine/auto/elon-musks-fliegendes-auto-tesla-spektakel-steckt-42867404,gesetzt,zwingend,Elon Musk,m,bekannt,-
+2026-10-24-08-13,2,https://web.de/magazine/politik/nahostkonflikt/us-botschafter-haelt-angriff-iran-wochenende-moeglich-42870604,aktuell,zwingend,"US-Botschafter, Trump",m,text,-
+2026-10-24-08-13,3,https://web.de/magazine/panorama/verbrechen-vermisste/grossbrand-kehlsteinhaus-berchtesgaden-polizei-verdaechtigen-fest-42870210,aktuell,naheliegend,-,-,-,-
+2026-10-24-08-13,4,https://web.de/magazine/sport/fussball/bundesliga/grosse-anteilnahme-zusammenbruch-bayern-trainer-kompany-42870386,aktuell,zwingend,Kompany,m,bild,-
+2026-10-24-08-13,5,https://web.de/magazine/ratgeber/videos/essen-trinken/obst-bessere-wahl-fruehstueck-42868244,gesetzt,frei,-,-,-,-
+2026-10-24-11-13,1,https://web.de/magazine/politik/wahlen/midterms/angebliches-umfrage-institut-faelscht-zahlen-fliegt-42871142,aktuell,naheliegend,-,-,-,-
+2026-10-24-11-13,2,https://web.de/magazine/politik/nahostkonflikt/umstaenden-iran-verbietet-us-schiffen-einfahrt-42871030,aktuell,naheliegend,Iran,-,-,-
+2026-10-24-11-13,3,https://web.de/magazine/wissen/wissenschaft-technik/implantat-therapie-typ-2-diabetes-veraendern-42871046,gesetzt,frei,-,-,-,-
+2026-10-24-11-13,4,https://web.de/magazine/sport/fussball/bundesliga/fc-bayern/zusammenbruch-bayern-trainers-eberl-update-kompany-42870922,aktuell,zwingend,"Eberl, Kompany",m,bild,-
+2026-10-24-11-13,5,https://web.de/magazine/panorama/verbrechen-vermisste/gefasster-motorradfahrer-kehlsteinhaus-berchtesgaden-angezuendet-42870210,aktuell,naheliegend,Motorradfahrer,m,text,-
+2026-10-24-15-13,1,https://web.de/magazine/politik/brasilien-machtwechsel-lula-bolsonaro-ringen-stimmen-42799544,aktuell,zwingend,"Lula, Bolsonaro",m,bekannt,-
+2026-10-24-15-13,2,https://web.de/magazine/gesundheit/alltag-leben-waehrend-chemotherapie-ueberhaupt-42860092,gesetzt,frei,Autorin,w,text,-
+2026-10-24-15-13,3,https://web.de/magazine/sport/fussball/bundesliga/bundesliga-live-ticker-konferenz-41292002,aktuell,naheliegend,Schalker,m,text,-
+2026-10-24-15-13,4,https://web.de/magazine/panorama/verbrechen-vermisste/staatsanwaltschaft-mutmasslicher-kehlsteinhaus-brandstifter-psychisch-krank-42870210,aktuell,naheliegend,Brandstifter,m,text,-
+2026-10-24-15-13,5,https://web.de/magazine/unterhaltung/stars/patrice-aminati-zeit-trennung-grausam-42870838,gesetzt,zwingend,Patrice Aminati,w,bekannt,-
+2026-10-24-19-13,1,https://web.de/magazine/politik/hunderttausende-frankreichs-strassen-ausschreitungen-abend-42872016,aktuell,naheliegend,-,-,-,-
+2026-10-24-19-13,2,https://web.de/magazine/gesundheit/bleibt-audhs-erwachsenen-jahrelang-unentdeckt-42866206,gesetzt,frei,Erwachsene,-,-,-
+2026-10-24-19-13,3,https://web.de/magazine/sport/fussball/bundesliga/borussia-dortmund/dortmund-schlaegt-frankfurt-springt-spitze-42872136,aktuell,naheliegend,BVB,-,-,-
+2026-10-24-19-13,4,https://web.de/magazine/auto/halloween-kostuem-steuer-teuer-42868912,gesetzt,frei,-,-,-,-
+2026-10-24-19-13,5,https://web.de/magazine/panorama/verbrechen-vermisste/hitlers-eagles-nest-zerstoert-ermittler-vermuten-brandstiftung-42870210,aktuell,naheliegend,-,-,-,-
+2026-10-25-06-14,1,https://web.de/magazine/politik/us-politik/trump-deutschen-autobauer-teil-wahlkampfs-42872424,aktuell,zwingend,Trump,m,bild,-
+2026-10-25-06-14,2,https://web.de/magazine/politik/copacabana-politischen-buehne-lula-bolsonaro-42872580,aktuell,naheliegend,"Lula, Bolsonaro",m,bekannt,-
+2026-10-25-06-14,3,https://web.de/magazine/politik/lage-eskaliert-protesten-albanien-42872524,aktuell,naheliegend,-,-,-,-
+2026-10-25-06-14,4,https://web.de/magazine/unterhaltung/adel/britische-royals/meghan-vater-missbrauchsvorwuerfen-konfrontiert-42872690,aktuell,zwingend,Meghan,w,bild,-
+2026-10-25-06-14,5,https://web.de/magazine/politik/russland-krieg-ukraine/musk-wirft-ukrainischem-militaer-missbrauch-starlink-42872246,aktuell,zwingend,Musk,m,bild,-
+2026-10-25-09-14,1,https://web.de/magazine/politik/wahlen/midterms/trump-deutschen-autobauer-teil-wahlkampfs-42872424,aktuell,zwingend,Trump,m,bild,-
+2026-10-25-09-14,2,https://web.de/magazine/politik/wahlen/richtungswahl-serbien-europa-spiel-42872610,aktuell,naheliegend,"Studentenliste, Vucic",-,-,-
+2026-10-25-09-14,3,https://web.de/magazine/ratgeber/finanzen-verbraucher/krebserregendes-schimmelpilzgift-kaffee-entdeckt-42672406,aktuell,frei,-,-,-,-
+2026-10-25-09-14,4,https://web.de/magazine/unterhaltung/adel/britische-royals/meghan-vater-enkel-archie-lilibet-kennenlernen-42872690,aktuell,zwingend,"Meghan, Thomas Markle",gemischt,text,-
+2026-10-25-09-14,5,https://web.de/magazine/unterhaltung/stars/feierabend-fimmel-oezdemir-aerger-42872520,gesetzt,zwingend,"Özdemir, Frau",gemischt,text,-
+2026-10-25-12-15,1,https://web.de/magazine/politik/wahlen/midterms/obama-greift-trump-us-wahlkampf-scharf-42873088,aktuell,zwingend,"Obama, Trump",m,bild,-
+2026-10-25-12-15,2,https://web.de/magazine/reise/duerfen-anbieter-route-kreuzfahrt-aendern-42873492,gesetzt,frei,-,-,-,-
+2026-10-25-12-15,3,https://web.de/magazine/sport/fussball/international/neymar-eskaliert-spiel-komplett-vinicius-regel-beschert-platzverweis-42873448,aktuell,zwingend,Neymar,m,bild,-
+2026-10-25-12-15,4,https://web.de/magazine/ratgeber/finanzen-verbraucher/krebserregendes-schimmelpilzgift-kaffee-entdeckt-42672406,aktuell,frei,-,-,-,-
+2026-10-25-12-15,5,https://web.de/magazine/unterhaltung/tv-shows/the-voice-of-germany/the-voice-kandidatin-verweigert-song-42873312,aktuell,naheliegend,"""The Voice""-Kandidatin",w,text,-
+2026-10-25-16-14,1,https://web.de/magazine/wissen/psychologie/nachrichten-hoffnung-42868220,gesetzt,frei,-,-,-,-
+2026-10-25-16-14,2,https://web.de/magazine/politik/inland/umfrage-mehrheit-rechnet-vorzeitigem-koalition-42874214,aktuell,naheliegend,Koalition,-,-,-
+2026-10-25-16-14,3,https://web.de/magazine/sport/fussball/bundesliga/bundesliga-live-ticker-hoffenheim-leverkusen-41292002,aktuell,zwingend,"Kramaric, Siebert",m,bild,-
+2026-10-25-16-14,4,https://web.de/magazine/wissen/tiere/fotos-zeigen-natur-vielfalt-42866936,gesetzt,frei,-,-,-,-
+2026-10-25-16-14,5,https://web.de/magazine/unterhaltung/stars/franziska-knabenreich-trauert-verlobten-42873936,gesetzt,zwingend,Franziska Knabenreich,w,text,-
+2026-10-25-20-13,1,https://web.de/magazine/politik/vertrag-tuerkei-deutschland-veraenderte-42872836,gesetzt,naheliegend,-,-,-,-
+2026-10-25-20-13,2,https://web.de/magazine/politik/inland/cdu-nominierung-ilse-aigner-42874656,aktuell,zwingend,Ilse Aigner,w,text,-
+2026-10-25-20-13,3,https://web.de/magazine/sport/fussball/international/fc-barcelona-real-madrid-live-clasico-live-ticker-40959736,aktuell,naheliegend,"Barça, Real",-,-,-
+2026-10-25-20-13,4,https://web.de/magazine/sport/formel-1/formel-1-live-kuert-antonelli-austin-weltmeister-40794092,aktuell,zwingend,Antonelli,m,bekannt,-
+2026-10-25-20-13,5,https://web.de/magazine/ratgeber/haus-garten/seltenes-problem-richtig-laestig-bettwanzen-los-42767756,gesetzt,frei,-,-,-,-
+2026-10-26-06-14,1,https://web.de/magazine/politik/wahlen/lula-siegt-brasilien-bolsonaro-erkennt-wahl-42874888,aktuell,zwingend,"Lula, Bolsonaro",m,bild,-
+2026-10-26-06-14,2,https://web.de/magazine/wirtschaft/videos/audi-chef-trump-wahlkampf-spd-politikerin-deutliche-worte-42874922,aktuell,zwingend,"Audi-Chef, Trump, SPD-Politikerin",gemischt,text,-
+2026-10-26-06-14,3,https://web.de/magazine/panorama/unfaelle-ungluecke/schiff-3-rammt-frachter-augenzeugenvideo-zeigt-unfall-42874778,aktuell,naheliegend,-,-,-,-
+2026-10-26-06-14,4,https://web.de/magazine/sport/darts/schindler-schreibt-deutsche-darts-geschichte-fliessen-traenen-42875302,aktuell,zwingend,Schindler,m,bild,-
+2026-10-26-06-14,5,https://web.de/magazine/unterhaltung/tv-shows/lafer-entsetzt-geschmacksprobe-spinnt-42869524,gesetzt,zwingend,"Lafer, Kandidatin (""Die"")",gemischt,text,-
+2026-10-26-09-14,1,https://web.de/magazine/politik/nahostkonflikt/bedeutet-wahl-israel-gaza-42863624,aktuell,naheliegend,-,-,-,-
+2026-10-26-09-14,2,https://web.de/magazine/panorama/unfaelle-ungluecke/schiff-3-rammt-frachter-polizei-nennt-unfallursache-42874778,aktuell,naheliegend,-,-,-,-
+2026-10-26-09-14,3,https://web.de/magazine/panorama/wetter/hamburgs-wasser-bundesamt-warnt-naechste-region-sturmflut-42875338,aktuell,naheliegend,-,-,-,-
+2026-10-26-09-14,4,https://web.de/magazine/sport/fussball/bundesliga/fc-bayern-feldspielerin-tor-42875750,aktuell,naheliegend,Feldspielerin,w,text,-
+2026-10-26-09-14,5,https://web.de/magazine/unterhaltung/musik/deutscher-musiker-reissleine-komplette-tour-verschoben-42874042,aktuell,zwingend,Deutscher Musiker,m,text,-
+2026-10-26-12-13,1,https://web.de/magazine/sport/fussball/bundesliga/fc-bayern/fc-bayern-stabilste-verein-weltfussball-42875432,gesetzt,naheliegend,FC Bayern,-,-,-
+2026-10-26-12-13,2,https://web.de/magazine/wirtschaft/deutsches-audi-werk-fuerchtet-zukunft-42876192,aktuell,naheliegend,Audi-Werk,-,-,-
+2026-10-26-12-13,3,https://web.de/magazine/panorama/unfaelle-ungluecke/kreuzfahrt-kollision-abgesagt-42874778,aktuell,naheliegend,-,-,-,-
+2026-10-26-12-13,4,https://web.de/magazine/unterhaltung/filme-serien-kino/tatort/traue-naechsten-tatort-schauen-42876132,gesetzt,naheliegend,-,-,-,-
+2026-10-26-12-13,5,https://web.de/magazine/sport/fussball/ddr-legende-heiko-weber-gestorben-42876814,aktuell,zwingend,Heiko Weber,m,bild,alt
+2026-10-26-16-18,1,https://web.de/magazine/politik/inland/schnickschnack-wohnungsbau-guenstiger-42874884,aktuell,frei,-,-,-,-
+2026-10-26-16-18,2,https://web.de/magazine/unterhaltung/filme-serien-kino/ki-hollywood-ersetzen-musks-odyssee-liefert-antworten-42877426,gesetzt,zwingend,"Christopher Nolan, Musk",m,bekannt,-
+2026-10-26-16-18,3,https://web.de/magazine/politik/inland/verband-warnt-50000-kuendigungen-42875896,aktuell,frei,-,-,-,-
+2026-10-26-16-18,4,https://web.de/magazine/panorama/naturkatastrophen/250000-tonnen-eisblock-bedroht-schweizer-bergdorf-42876276,aktuell,naheliegend,-,-,-,-
+2026-10-26-16-18,5,https://web.de/magazine/panorama/verbrechen-vermisste/bayern-oeffnet-haustuer-erschossen-42877436,aktuell,naheliegend,Mann,m,text,-
+2026-10-26-20-14,1,https://web.de/magazine/politik/inland/deutschen-verstaendnis-wut-frankreichs-generation-z-42877372,aktuell,naheliegend,Generation Z,-,-,jung
+2026-10-26-20-14,2,https://web.de/magazine/politik/inland/konzern-droht-investitionsstopp-deutschland-42877968,aktuell,naheliegend,Konzern,-,-,-
+2026-10-26-20-14,3,https://web.de/magazine/sport/fussball/international/verleihung-ballon-dor-liveticker-finale-entscheidung-verschiebt-42877828,aktuell,zwingend,"Kane, Yamal, Mbappé",m,bekannt,-
+2026-10-26-20-14,4,https://web.de/magazine/unterhaltung/stars/barbara-becker-dafuer-entscheiden-42877708,gesetzt,zwingend,Barbara Becker,w,text,-
+2026-10-26-20-14,5,https://web.de/magazine/panorama/verbrechen-vermisste/streit-hitlergruss-deutscher-stirbt-rockkonzert-schweiz-42878720,aktuell,naheliegend,Deutscher,m,text,-
+2026-10-27-06-15,1,https://web.de/magazine/politik/wahlniederlage-flavio-bolsonaro-paesse-abgeben-42877662,aktuell,zwingend,Flávio Bolsonaro,m,bild,-
+2026-10-27-06-15,2,https://web.de/magazine/sport/fussball/international/bayerns-harry-kane-gewinnt-ballon-dor-42878854,aktuell,zwingend,Harry Kane,m,bild,-
+2026-10-27-06-15,3,https://web.de/magazine/politik/politische-talkshows/pflegende-ehefrau-bemaengelt-pflegereform-platzt-gerade-kragen-42879322,aktuell,zwingend,Pflegende Ehefrau,w,text,-
+2026-10-27-06-15,4,https://web.de/magazine/unterhaltung/tv-shows/wwm/wwm-kandidat-versteht-gag-frage-500-euro-42877838,gesetzt,naheliegend,Kandidat,m,text,-
+2026-10-27-06-15,5,https://web.de/magazine/wissen/natur-umwelt/schoensten-panoramabilder-welt-42867798,gesetzt,frei,-,-,-,-
+2026-10-27-09-13,1,https://web.de/magazine/politik/schicksalswahl-israel-netanjahus-aera-42879246,aktuell,zwingend,Netanjahu,m,bekannt,-
+2026-10-27-09-13,2,https://web.de/magazine/panorama/aus-aller-welt/10000-ebola-faelle-demokratischer-republik-kongo-42880030,aktuell,naheliegend,-,-,-,-
+2026-10-27-09-13,3,https://web.de/magazine/sport/fussball/bundesliga/fc-bayern/reaktionen-kanes-langer-unglaublichsten-zielpunkt-erreicht-42879564,aktuell,zwingend,Kane,m,bild,-
+2026-10-27-09-13,4,https://web.de/magazine/politik/russland-krieg-ukraine/angeblicher-inselkauf-selenskyj-steckt-geruechten-42877040,aktuell,zwingend,Selenskyj,m,bild,-
+2026-10-27-09-13,5,https://web.de/magazine/reise/20-beliebtesten-deutschen-kleinstaedte-42876510,gesetzt,frei,-,-,-,-
+2026-10-27-12-38,1,https://web.de/magazine/sport/fussball/bundesliga/fc-bayern/kane-gewinnt-ballon-dor-ewig-unterschaetzte-42879718,gesetzt,zwingend,"Kane, Eltern",m,bild,-
+2026-10-27-12-38,2,https://web.de/magazine/politik/inland/fuenf-bundeslaender-endlagersuche-endgueltig-raus-42880842,aktuell,naheliegend,-,-,-,-
+2026-10-27-12-38,3,https://web.de/magazine/panorama/verbrechen-vermisste/auto-faehrt-nahe-hannover-menschengruppe-festnahmen-42879380,aktuell,naheliegend,-,-,-,-
+2026-10-27-12-38,4,https://web.de/magazine/sport/fussball/international/kritik-thierry-henry-spitze-yamal-42880828,aktuell,zwingend,"Henry, Yamal",m,bild,-
+2026-10-27-12-38,5,https://web.de/magazine/unterhaltung/stars/moderatorin-franziska-knabenreich-verlobten-tot-42880020,aktuell,zwingend,Franziska Knabenreich,w,text,-
+2026-10-27-16-33,1,https://web.de/magazine/politik/russland-krieg-ukraine/norwegen-finnland-sprechen-erstmals-putin-ukraine-krieg-42880416,aktuell,zwingend,Putin,m,bild,-
+2026-10-27-16-33,2,https://web.de/magazine/politik/wahlen/bundespraesidentenwahl/staatsoberhaupt-42881076,aktuell,zwingend,"""Sie"" (mögliches Staatsoberhaupt)",w,text,-
+2026-10-27-16-33,3,https://web.de/magazine/panorama/aus-aller-welt/deutschland/dauerkranker-lehrerin-wesel-droht-haftstrafe-42880870,aktuell,zwingend,Lehrerin,w,text,-
+2026-10-27-16-33,4,https://web.de/magazine/unterhaltung/stars/langjaehriges-gesicht-ard-buffet-jacqueline-stuhler-tot-42882052,aktuell,zwingend,Jacqueline Stuhler,w,bild,-
+2026-10-27-16-33,5,https://web.de/magazine/unterhaltung/stars/people-magazin-kuert-sexiest-alive-35274110,aktuell,zwingend,"""Sexiest Man Alive""",m,text,-
+2026-10-27-20-14,1,https://web.de/magazine/politik/wahlen/netanjahus-likud-partei-prognosen-vorn-42882812,aktuell,naheliegend,Netanjahu,m,bekannt,-
+2026-10-27-20-14,2,https://web.de/magazine/politik/nahostkonflikt/trump-konflikt-verhaengnis-42877928,aktuell,zwingend,Trump,m,bild,-
+2026-10-27-20-14,3,https://web.de/magazine/sport/fussball/dfb-pokal/dfb-pokal-live-ticker-konferenz-41267866,aktuell,naheliegend,"Gladbach, Darmstadt, BVB",-,-,-
+2026-10-27-20-14,4,https://web.de/magazine/wissen/klima/ueberreiche-treiben-welt-klimakollaps-42879990,aktuell,frei,Überreiche,-,-,-
+2026-10-27-20-14,5,https://web.de/magazine/politik/wahlen/landtagswahlen/abgeordnetenhaus-berlin/politik-ausgrenzung-erfolgreich-cdu-afd-politiker-waehlen-42880382,aktuell,naheliegend,"CDU, AfD-Politiker",m,text,-
+2026-10-28-06-18,1,https://web.de/magazine/politik/wahlen/netanjahu-israel-wahl-vorn-mehrheit-42882994,aktuell,zwingend,Netanjahu,m,bekannt,-
+2026-10-28-06-18,2,https://web.de/magazine/politik/politische-talkshows/reaktion-anke-rehlinger-bringt-markus-lanz-lachen-42883590,aktuell,zwingend,"Anke Rehlinger, Markus Lanz",gemischt,text,-
+2026-10-28-06-18,3,https://web.de/magazine/politik/us-politik/wahlverlierer-bolsonaro-flieht-offenbar-usa-erteilen-visum-42882962,aktuell,zwingend,Bolsonaro,m,bild,-
+2026-10-28-06-18,4,https://web.de/magazine/panorama/verbrechen-vermisste/52-jahren-geloest-serienmoerder-ted-bundy-toetete-teenagerin-42883366,aktuell,zwingend,"Serienmörder, Teenagerin",gemischt,text,-
+2026-10-28-06-18,5,https://web.de/magazine/unterhaltung/stars/torsten-straeter-stichelt-friedrich-merz-42883038,gesetzt,zwingend,"Torsten Sträter, Friedrich Merz",m,text,-
+2026-10-28-09-14,1,https://web.de/magazine/politik/wahlen/midterms/midterms-heftig-schlaegt-bezahlbarkeitskrise-usa-42883620,aktuell,frei,-,-,-,-
+2026-10-28-09-14,2,https://web.de/magazine/politik/inland/wettet-totes-pferd-umweltminister-kritisiert-audi-chef-42883074,aktuell,zwingend,"Umweltminister, Audi-Chef",m,text,-
+2026-10-28-09-14,3,https://web.de/magazine/politik/wahlen/bundespraesidentenwahl/merz-klarstellung-steinmeier-nachfolge-42883802,aktuell,zwingend,Merz,m,bild,-
+2026-10-28-09-14,4,https://web.de/magazine/sport/fussball/nationalmannschaft/fuellkrug-trifft-trifft-zurueck-dfb-team-42883852,gesetzt,zwingend,Füllkrug,m,bild,-
+2026-10-28-09-14,5,https://web.de/magazine/panorama/verbrechen-vermisste/52-jahren-geloest-beruechtigter-serienmoerder-toetete-teenagerin-42883366,aktuell,zwingend,"Serienmörder, Teenagerin",gemischt,text,-
+2026-10-28-12-16,1,https://web.de/magazine/panorama/unfaelle-ungluecke/30-tote-zugunglueck-spanien-vermutungen-ursache-42884238,aktuell,naheliegend,-,-,-,-
+2026-10-28-12-16,2,https://web.de/magazine/politik/israels-schicksalswahl-zitterpartie-42883918,aktuell,naheliegend,-,-,-,-
+2026-10-28-12-16,3,https://web.de/magazine/sport/fussball/bundesliga/henke-nennt-aktuelle-debatte-kompany-unehrlich-42879902,aktuell,zwingend,"Henke, Kompany",m,bild,-
+2026-10-28-12-16,4,https://web.de/magazine/politik/russland-krieg-ukraine/operation-veles-ukraine-dreht-russische-taktik-42884300,aktuell,naheliegend,-,-,-,-
+2026-10-28-12-16,5,https://web.de/magazine/unterhaltung/stars/heidi-klums-spektakulaerste-halloween-kostueme-cyborg-medusa-37364928,gesetzt,zwingend,Heidi Klum,w,bild,-
+2026-10-28-16-18,1,https://web.de/magazine/politik/wahlen/van-aken-verhaertung-bevoelkerung-extrem-42884724,aktuell,zwingend,Van Aken,m,bild,-
+2026-10-28-16-18,2,https://web.de/magazine/panorama/unfaelle-ungluecke/zugunglueck-spanien-wissen--42886058,aktuell,naheliegend,-,-,-,-
+2026-10-28-16-18,3,https://web.de/magazine/wissen/geschichte/fund-fachleute-verbluefft-42884396,gesetzt,frei,-,-,-,-
+2026-10-28-16-18,4,https://web.de/magazine/sport/fussball/ostdeutsche-identitaet-lebt-fussballstadien-42876000,gesetzt,naheliegend,Fans,-,-,-
+2026-10-28-16-18,5,https://web.de/magazine/panorama/verbrechen-vermisste/papageieneier-bh-schmugglerring-auffliegen-42884200,gesetzt,naheliegend,Schmugglerring,-,-,-
+2026-10-28-20-14,1,https://web.de/magazine/panorama/unfaelle-ungluecke/ueberlebende-schildern-chaos-zugunglueck-spanien-42886168,aktuell,naheliegend,Überlebende,-,-,-
+2026-10-28-20-14,2,https://web.de/magazine/sport/fussball/kompany-hirnhautreizung-krankenhaus-entlassen-42886728,aktuell,zwingend,Kompany,m,bild,-
+2026-10-28-20-14,3,https://web.de/magazine/panorama/unfaelle-ungluecke/details-wolfsangriff-behoerden-pruefen-wildpark-42886464,aktuell,naheliegend,Mädchen,w,text,jung
+2026-10-28-20-14,4,https://web.de/magazine/sport/fussball/dfb-pokal/dfb-pokal-live-ticker-konferenz-41267866,aktuell,naheliegend,"Gladbach, Darmstadt, BVB",-,-,-
+2026-10-28-20-14,5,https://web.de/magazine/unterhaltung/filme-serien-kino/talent-beruehmte-eltern-laengst-42868004,gesetzt,frei,Nepo-Babys,-,-,-
+2026-10-29-06-15,1,https://web.de/magazine/panorama/unfaelle-ungluecke/suche-opfern-nachts-42887058,aktuell,naheliegend,-,-,-,-
+2026-10-29-06-15,2,https://web.de/magazine/sport/fussball/kompany-klinik-entlassen-eberl-diagnose-42886728,aktuell,zwingend,"Kompany, Eberl",m,bild,-
+2026-10-29-06-15,3,https://web.de/magazine/politik/politische-talkshows/berliner-spd-chef-liefert-hitziges-wortgefecht-lanz-42887526,aktuell,zwingend,"Markus Lanz, Steffen Krach",m,text,-
+2026-10-29-06-15,4,https://web.de/magazine/panorama/unfaelle-ungluecke/details-wolfsangriff-behoerden-pruefen-konsequenzen-42886464,aktuell,naheliegend,Mädchen,w,text,jung
+2026-10-29-06-15,5,https://web.de/magazine/unterhaltung/stars/polizei-stellt-ermittlungen-tod-panettiere-42887030,aktuell,zwingend,Hayden Panettiere,w,bild,-
+2026-10-29-09-16,1,https://web.de/magazine/gesundheit/psychoterapeutin-symptome-erklaerung-fehlt-42876022,gesetzt,zwingend,Psychotherapeutin,w,text,-
+2026-10-29-09-16,2,https://web.de/magazine/politik/inland/panne-offenbart-eralps-angst-42887780,aktuell,zwingend,Eralp,w,bild,-
+2026-10-29-09-16,3,https://web.de/magazine/politik/inland/zahl-geduldeten-deutschland-rueckgang-deutlich-42887170,aktuell,frei,Geduldete,-,-,-
+2026-10-29-09-16,4,https://web.de/magazine/panorama/aus-aller-welt/weltreise-endet-chaos-obdachlose-passagiere-42887912,aktuell,naheliegend,Passagiere,-,-,-
+2026-10-29-09-16,5,https://web.de/magazine/unterhaltung/stars/gzsz-star-schaltete-drohungen-polizei-42887808,aktuell,zwingend,GZSZ-Star,unklar,-,-
+2026-10-29-12-30,1,https://web.de/magazine/politik/wahlen/midterms/exorbitant-teurer-wahlkampf-fragwuerdigen-regeln-42884048,aktuell,naheliegend,-,-,-,-
+2026-10-29-12-30,2,https://web.de/magazine/politik/inland/panne-eralps-angst-deutlich-politikerin-42887780,aktuell,zwingend,Eralp,w,bild,-
+2026-10-29-12-30,3,https://web.de/magazine/panorama/unfaelle-ungluecke/zugunglueck-spanien-protokoll-offenbart-fatale-fehlentscheidung-42888596,aktuell,naheliegend,-,-,-,-
+2026-10-29-12-30,4,https://web.de/magazine/panorama/aus-aller-welt/weltreise-endet-chaos-passagiere-42887912,aktuell,naheliegend,Passagiere,-,-,-
+2026-10-29-12-30,5,https://web.de/magazine/unterhaltung/stars/mario-adorf-monate-tod-beigesetzt-42888866,aktuell,zwingend,Mario Adorf,m,bild,alt
+2026-10-29-16-29,1,https://web.de/magazine/politik/inland/angst-debatte-belastungsprobe-rot-gruen-rot-berlin-42890078,aktuell,zwingend,Eralp,w,bild,-
+2026-10-29-16-29,2,https://web.de/magazine/politik/us-politik/trickserei-alaska-wahl-trump-sauer-42887422,aktuell,zwingend,Trump,m,bild,-
+2026-10-29-16-29,3,https://web.de/magazine/unterhaltung/stars/pfarrerstochter-fraeuleinwunder-trauer-elke-sommer-42888006,aktuell,zwingend,Elke Sommer,w,bild,alt
+2026-10-29-16-29,4,https://web.de/magazine/ratgeber/finanzen-verbraucher/phishing-masche-zielt-jobsuchende-42670410,gesetzt,frei,Jobsuchende,-,-,-
+2026-10-29-16-29,5,https://web.de/magazine/unterhaltung/stars/heino-erzwingt-gegendertem-umbenennung-tv-films-42890080,aktuell,zwingend,Heino,m,bild,alt
+2026-10-29-20-16,1,https://web.de/magazine/wissen/klima/lage-weltuntergangsgletscher-gravierender-gedacht-42881246,gesetzt,frei,-,-,-,-
+2026-10-29-20-16,2,https://web.de/magazine/unterhaltung/stars/star-trek-legende-patrick-stewart-86-jahren-gestorben-42890862,aktuell,zwingend,Patrick Stewart,m,text,alt
+2026-10-29-20-16,3,https://web.de/magazine/sport/tennis/zverev-erstmals-nummer-weltrangliste-42890774,aktuell,zwingend,Zverev,m,bild,-
+2026-10-29-20-16,4,https://web.de/magazine/wissen/psychologie/leben-lebenswert-faktor-ueberwiegt-42888692,gesetzt,frei,-,-,-,-
+2026-10-29-20-16,5,https://web.de/magazine/unterhaltung/stars/christine-neubauer-tv-absage-42889338,aktuell,zwingend,Christine Neubauer,w,bild,-
+2026-10-30-06-18,1,https://web.de/magazine/politik/inland/krach-eralps-bedenken-signal-verheerend-42891034,aktuell,zwingend,Eralp,w,bild,-
+2026-10-30-06-18,2,https://web.de/magazine/politik/politische-talkshows/deutschland-abgrund-formulierung-hakt-lanz-42891426,aktuell,zwingend,"Blume, Lanz",m,bild,-
+2026-10-30-06-18,3,https://web.de/magazine/unterhaltung/stars/tod-patrick-stewart-hollywood-stars-trauern-grossen-42891418,aktuell,zwingend,Patrick Stewart,m,bild,alt
+2026-10-30-06-18,4,https://web.de/magazine/sport/tennis/zverev-coup-wien-besten-gefuehle-welt-42891400,aktuell,zwingend,"Zverev, Thomalla",gemischt,bekannt,-
+2026-10-30-06-18,5,https://web.de/magazine/unterhaltung/filme-serien-kino/bergretter-staffel-beginnt-schock-diagnose-42888378,gesetzt,naheliegend,-,-,-,-
+2026-10-30-09-14,1,https://web.de/magazine/politik/inland/gen-z-mobilisiert-protesten-30-staedten-42888322,aktuell,naheliegend,Gen Z,-,-,jung
+2026-10-30-09-14,2,https://web.de/magazine/wirtschaft/audi-gewinn-bricht-87-prozent-42891834,aktuell,naheliegend,Audi,-,-,-
+2026-10-30-09-14,3,https://web.de/magazine/wirtschaft/historischer-hackerangriff-milliardenschweren-folgen-42891556,aktuell,frei,-,-,-,-
+2026-10-30-09-14,4,https://web.de/magazine/unterhaltung/tv-shows/verpatzter-auftakt-zdf-show-journal-deluxe-42891660,gesetzt,zwingend,Schroeder,m,bild,-
+2026-10-30-09-14,5,https://web.de/magazine/panorama/unfaelle-ungluecke/schulbus-20-kindern-verunglueckt-bad-oldesloe-42891758,aktuell,naheliegend,Kinder,-,-,jung
+2026-10-30-12-37,1,https://web.de/magazine/sport/tennis/zverev-weltrangliste-luegt--42891780,gesetzt,zwingend,Zverev,m,bild,-
+2026-10-30-12-37,2,https://web.de/magazine/politik/inland/gen-z-mobilisiert-protesten-jugendorganisationen-42888322,aktuell,naheliegend,Gen Z,-,-,jung
+2026-10-30-12-37,3,https://web.de/magazine/wirtschaft/historischer-hackerangriff-milliardenschweren-folgen-42891556,aktuell,frei,-,-,-,-
+2026-10-30-12-37,4,https://web.de/magazine/sport/leichtathletik/weitspringerin-julieta-gallego-stirbt-zugkatastrophe-42892154,aktuell,zwingend,Weitspringerin Gallego,w,text,-
+2026-10-30-12-37,5,https://web.de/magazine/panorama/verbrechen-vermisste/spur-verliert-alpen-vater-carolin-schmidt-moegliche-wege-42779072,aktuell,zwingend,"Carolin Schmidt, Vater",gemischt,text,-
+2026-10-30-16-26,1,https://web.de/magazine/politik/inland/arbeitsdeal-folgen-42888798,gesetzt,frei,-,-,-,-
+2026-10-30-16-26,2,https://web.de/magazine/sport/fussball/nationalmannschaft/passt-system-42891578,gesetzt,naheliegend,"""der Mann""",m,text,-
+2026-10-30-16-26,3,https://web.de/magazine/panorama/verbrechen-vermisste/pike-meldet-gescheiterter-hinrichtung-wort-42894232,aktuell,zwingend,Pike,unklar,-,-
+2026-10-30-16-26,4,https://web.de/magazine/unterhaltung/stars/adhs-verband-stellung-kritik-annika-laus-buch-42894302,aktuell,zwingend,"Annika Lau, Sohn",gemischt,text,-
+2026-10-30-16-26,5,https://web.de/magazine/ratgeber/finanzen-verbraucher/big-mac-deutschland-burger-28-verschiedene-preise-42894122,gesetzt,frei,-,-,-,-
+2026-10-30-20-13,1,https://web.de/magazine/politik/inland/wars-koalition-42893898,aktuell,naheliegend,Koalition,-,-,-
+2026-10-30-20-13,2,https://web.de/magazine/ratgeber/finanzen-verbraucher/familie-belasten-spritpreise-extrem-42865010,gesetzt,frei,Pendelnde,-,-,-
+2026-10-30-20-13,3,https://web.de/magazine/sport/fussball/bundesliga/bundesliga-live-ticker-elversberg-mainz-41292002,aktuell,naheliegend,"Elversberg, Mainz",-,-,-
+2026-10-30-20-13,4,https://web.de/magazine/unterhaltung/stars/martin-ruetter-unterschaetzt-42892812,gesetzt,zwingend,Martin Rütter,m,bild,-
+2026-10-30-20-13,5,https://web.de/magazine/unterhaltung/stars/boris-becker-packt-almsick-premiere-familienleben-42894572,gesetzt,zwingend,"Boris Becker, Almsick",gemischt,text,-
+2026-10-31-06-13,1,https://web.de/magazine/politik/leyen-ignoriert-wunsch-merz-42895320,aktuell,zwingend,"Von der Leyen, Merz",gemischt,bekannt,-
+2026-10-31-06-13,2,https://web.de/magazine/politik/wadephul-lehnt-foto-lawrow-kontert-scharf-42895346,aktuell,zwingend,"Wadephul, Lawrow",m,bild,-
+2026-10-31-06-13,3,https://web.de/magazine/politik/inland/berliner-linke-debatten-ueberlagern-prozess-42895082,aktuell,naheliegend,Berliner Linke,-,-,-
+2026-10-31-06-13,4,https://web.de/magazine/unterhaltung/stars/martin-ruetter-unterschaetzt-42892812,gesetzt,zwingend,Martin Rütter,m,bild,-
+2026-10-31-06-13,5,https://web.de/magazine/unterhaltung/stars/rurik-gislason-erhebt-schwere-vorwuerfe-ex-klub-sandhausen-42894892,aktuell,zwingend,Rúrik Gíslason,m,bild,-
+2026-10-31-09-13,1,https://web.de/magazine/politik/leyen-ignoriert-wunsch-merz-42895320,aktuell,zwingend,"Von der Leyen, Merz",gemischt,bekannt,-
+2026-10-31-09-13,2,https://web.de/magazine/politik/wadephul-lehnt-foto-lawrow-kontert-scharf-42895346,aktuell,zwingend,"Wadephul, Lawrow",m,bild,-
+2026-10-31-09-13,3,https://web.de/magazine/politik/wahlen/midterms/alaska-trumps-regierung-unternimmt-schritt-42894998,aktuell,naheliegend,Trumps Regierung,m,bekannt,-
+2026-10-31-09-13,4,https://web.de/magazine/unterhaltung/stars/angela-merkel-spricht-gesundheitlichen-probleme-42892908,aktuell,zwingend,Angela Merkel,w,bild,alt
+2026-10-31-09-13,5,https://web.de/magazine/sport/darts/sherrock-schlaegt-littler-gewinnt-501000-pfund-42895572,aktuell,zwingend,"Sherrock, Littler",gemischt,bild,-
+2026-10-31-12-19,1,https://web.de/magazine/wissen/psychologie/bestatter-gespraech-trauer-egoistische-kuh-42860424,gesetzt,frei,Bestatter,m,text,-
+2026-10-31-12-19,2,https://web.de/magazine/politik/inland/rueckkehr-politik-lindners-einstellung-42895760,gesetzt,zwingend,Lindner,m,bild,-
+2026-10-31-12-19,3,https://web.de/magazine/unterhaltung/tv-shows/thomas-gottschalk-schaut-kaulitz-show-42895768,gesetzt,zwingend,"Gottschalk, Kaulitz",m,bild,-
+2026-10-31-12-19,4,https://web.de/magazine/digital/sms-todes-sicherheitsluecke-bedroht-millionen-android-handys-42894348,aktuell,frei,-,-,-,-
+2026-10-31-12-19,5,https://web.de/magazine/unterhaltung/stars/angela-merkel-spricht-gesundheitlichen-probleme-42892908,aktuell,zwingend,Angela Merkel,w,bild,alt
+2026-10-31-16-13,1,https://web.de/magazine/ratgeber/finanzen-verbraucher/november-regeln-kredite-bahntickets-wichtige-fristen-42860446,gesetzt,frei,-,-,-,-
+2026-10-31-16-13,2,https://web.de/magazine/politik/inland/rot-gruen-rote-koalitionsgespraeche-42896670,aktuell,naheliegend,Koalition,-,-,-
+2026-10-31-16-13,3,https://web.de/magazine/sport/fussball/bundesliga/bundesliga-live-ticker-konferenz-41292002,aktuell,naheliegend,Schalker,m,text,-
+2026-10-31-16-13,4,https://web.de/magazine/panorama/verbrechen-vermisste/deutsche-verschwindet-tuerkischem-flughafen-42896240,aktuell,zwingend,Deutsche (Frau),w,text,-
+2026-10-31-16-13,5,https://web.de/magazine/wissen/geschichte/halloween-braeuche-frueher-liebe-ging-38804532,gesetzt,frei,-,-,-,-
+2026-10-31-20-13,1,https://web.de/magazine/politik/wahlen/midterms/demokraten-trump-sieg-paroli-bieten-42892896,aktuell,naheliegend,"Demokraten, Trump",m,bekannt,-
+2026-10-31-20-13,2,https://web.de/magazine/politik/inland/hamburg-frankfurt-koeln-ueberall-jugendproteste-friedlich-42895616,aktuell,naheliegend,Jugendliche,-,-,jung
+2026-10-31-20-13,3,https://web.de/magazine/politik/inland/sparposten-lief-protest-gen-z-muenchen-42897016,aktuell,naheliegend,Gen Z,-,-,jung
+2026-10-31-20-13,4,https://web.de/magazine/sport/fussball/bundesliga/bayern-stolpert-wildem-klassiker-42897150,aktuell,naheliegend,Bayern,-,-,-
+2026-10-31-20-13,5,https://web.de/magazine/wissen/wissenschaft-technik/maennlichkeit-maenner-krank-maenner-frueher-sterben-42896064,gesetzt,frei,Männer,m,text,-
+2026-11-01-06-13,1,https://web.de/magazine/politik/inland/ausschreitungen-frankfurt-koeln-ueberschatten-gen-z-demos-42897388,aktuell,naheliegend,Gen Z,-,-,jung
+2026-11-01-06-13,2,https://web.de/magazine/politik/wahlen/midterms/demokraten-trump-sieg-paroli-bieten-42892896,aktuell,naheliegend,"Demokraten, Trump",m,bekannt,-
+2026-11-01-06-13,3,https://web.de/magazine/sport/fussball/bundesliga/bayern-stolpert-wildem-klassiker-42897150,aktuell,naheliegend,Bayern,-,-,-
+2026-11-01-06-13,4,https://web.de/magazine/sport/fussball/bundesliga/trauernder-kimmich-vater-begleitet-42897284,aktuell,zwingend,"Kimmich, Vater",m,text,-
+2026-11-01-06-13,5,https://web.de/magazine/politik/videos/inland/weidel-frauenbild-afd-katastrophal-42897484,aktuell,zwingend,Weidel,w,bild,-
+2026-11-01-09-13,1,https://web.de/magazine/politik/inland/ausschreitungen-frankfurt-koeln-ueberschatten-gen-z-demos-42897388,aktuell,naheliegend,Gen Z,-,-,jung
+2026-11-01-09-13,2,https://web.de/magazine/sport/fussball/bundesliga/bvb-zeigt-qualitaet-bayern-ungewohntes-problem-42897792,aktuell,naheliegend,"BVB, Bayern",-,-,-
+2026-11-01-09-13,3,https://web.de/magazine/unterhaltung/stars/blutig-abgefahren-heidi-klum-verbluefft-halloween-kostuem-42897762,aktuell,zwingend,Heidi Klum,w,bild,-
+2026-11-01-09-13,4,https://web.de/magazine/politik/inland/kramp-karrenbauer-warnt-afd-linken-42897442,aktuell,zwingend,Kramp-Karrenbauer,w,bild,-
+2026-11-01-09-13,5,https://web.de/magazine/auto/fuehrerschein-umtausch-handeln-42894130,gesetzt,frei,-,-,-,-
+2026-11-01-12-15,1,https://web.de/magazine/politik/inland/reul-proteste-linksextremisten-gewaltbereiten-jungen-maennern-gekapert-42897388,aktuell,zwingend,"Reul, junge Männer",m,text,-
+2026-11-01-12-15,2,https://web.de/magazine/politik/inland/dunkelheit-brach-chaos-frankfurt-42898160,aktuell,naheliegend,-,-,-,-
+2026-11-01-12-15,3,https://web.de/magazine/sport/fussball/bundesliga/fc-bayern/ballack-ruegt-bayern-bosse-karl-eberl-kontert-42897984,aktuell,zwingend,"Karl, Ballack, Eberl",m,bild,-
+2026-11-01-12-15,4,https://web.de/magazine/unterhaltung/stars/deutsche-influencerin-stiehlt-heidi-klum-show-42897990,gesetzt,zwingend,"Influencerin, Heidi Klum",w,text,-
+2026-11-01-12-15,5,https://web.de/magazine/unterhaltung/stars/dieter-bohlen-richtig-kragen-platzt-42898388,aktuell,zwingend,Dieter Bohlen,m,bild,-
+2026-11-01-16-14,1,https://web.de/magazine/politik/wahlen/midterms/versucht-trump-regierung-wahlprozesse-beeinflussen-42891882,aktuell,naheliegend,Trump-Regierung,m,bekannt,-
+2026-11-01-16-14,2,https://web.de/magazine/politik/inland/krawalle-frankfurt-was-bekannt-ist-42899194,aktuell,naheliegend,-,-,-,-
+2026-11-01-16-14,3,https://web.de/magazine/ratgeber/essen-trinken/regelmaessig-tee-trinken-herz-schuetzen-fehler-erhoeht-risiko-42898778,gesetzt,frei,-,-,-,-
+2026-11-01-16-14,4,https://web.de/magazine/sport/fussball/bundesliga/bundesliga-live-ticker-union-berlin-koeln-41292002,aktuell,zwingend,El-Mala-Brüder,m,text,-
+2026-11-01-16-14,5,https://web.de/magazine/panorama/videos/aus-aller-welt/deutschland/unfall-hotspot-allguth-stein-muenchen-internetphaenomen-42894090,gesetzt,naheliegend,-,-,-,-
+2026-11-01-20-13,1,https://web.de/magazine/wissen/psychologie/nachrichten-bessere-welt-hoffen-42887726,gesetzt,frei,-,-,-,-
+2026-11-01-20-13,2,https://web.de/magazine/panorama/kremlkritiker-vergiftet-hilft-ermittlern-totenbett-42885176,gesetzt,zwingend,Litwinenko,m,bild,-
+2026-11-01-20-13,3,https://web.de/magazine/politik/inland/krawall-nacht-geraten-migrantische-taeter-fokus-42897540,aktuell,naheliegend,Täter,-,-,-
+2026-11-01-20-13,4,https://web.de/magazine/politik/bulgarien-praesidentin-jotowa-prognosen-vorn-42899622,aktuell,zwingend,Ilijana Jotowa,w,text,-
+2026-11-01-20-13,5,https://web.de/magazine/unterhaltung/stars/michael-douglas-verraet-jack-nicholson-42899436,gesetzt,zwingend,"Michael Douglas, Jack Nicholson",m,bild,alt
+2026-11-02-06-15,1,https://web.de/magazine/politik/inland/alarmstufe-dunkelrot-kanzler-trifft-veraergerte-basis-42900164,aktuell,zwingend,Kanzler,m,text,-
+2026-11-02-06-15,2,https://web.de/magazine/wirtschaft/wirtschaftsverbaende-laufen-sturm-geplante-plastiksteuer-42900056,aktuell,frei,Wirtschaftsverbände,-,-,-
+2026-11-02-06-15,3,https://web.de/magazine/sport/formel-1/antonelli-kroent-juengsten-formel-1-weltmeister-42899692,aktuell,zwingend,Antonelli,m,bild,jung
+2026-11-02-06-15,4,https://web.de/magazine/ratgeber/finanzen-verbraucher/achtung-nadeln-halloween-suessigkeiten-faelle-mehreren-bundeslaendern-42899842,aktuell,frei,-,-,-,-
+2026-11-02-06-15,5,https://web.de/magazine/unterhaltung/filme-serien-kino/harry-potter/morddrohungen-harry-potter-star-paapa-essiedu-verteidigt-rolle-42899490,gesetzt,zwingend,"""Harry Potter""-Star",m,text,-
+2026-11-02-09-17,1,https://web.de/magazine/politik/inland/michael-hose-vertrauen-nacht-zurueck-42894600,gesetzt,zwingend,Hose,m,bild,-
+2026-11-02-09-17,2,https://web.de/magazine/politik/inland/baerbel-bas-spricht-tod-stieftochter-aerger-union-42900500,aktuell,zwingend,Bärbel Bas,w,bild,-
+2026-11-02-09-17,3,https://web.de/magazine/politik/inland/tausende-mieter-alarmierten-app-aemter-42900074,gesetzt,naheliegend,Mieter,-,-,-
+2026-11-02-09-17,4,https://web.de/magazine/sport/formel-1/riesenzoff-ferrari-lewis-hamilton-stinksauer-42900318,aktuell,zwingend,Lewis Hamilton,m,bekannt,-
+2026-11-02-09-17,5,https://web.de/magazine/ratgeber/finanzen-verbraucher/achtung-nadeln-halloween-suessigkeiten-faelle-mehreren-bundeslaendern-42899842,aktuell,frei,-,-,-,-
+2026-11-02-12-29,1,https://web.de/magazine/politik/inland/25-milliarden-euro-hubschrauber-schiessen-42900986,aktuell,naheliegend,Bundeswehr,-,-,-
+2026-11-02-12-29,2,https://web.de/magazine/gesundheit/ueberstandenem-krebs-gut-42884032,gesetzt,frei,Autorin,w,text,-
+2026-11-02-12-29,3,https://web.de/magazine/panorama/unfaelle-ungluecke/freunde-20-jaehrigen-gipfel-zurueck-42901412,aktuell,naheliegend,20-Jähriger,m,text,jung
+2026-11-02-12-29,4,https://web.de/magazine/unterhaltung/stars/jan-hofer-verraet-wahres-alter-42900804,gesetzt,zwingend,Jan Hofer,m,bild,alt
+2026-11-02-12-29,5,https://web.de/magazine/sport/nfl/52-jahren-gewinnen-42901158,aktuell,naheliegend,-,-,-,-
+2026-11-02-16-33,1,https://web.de/magazine/politik/inland/ki-ressourcenschleuder-leisten-42880018,gesetzt,frei,-,-,-,-
+2026-11-02-16-33,2,https://web.de/magazine/politik/inland/reiches-gesetzentwurf-praxis-wirkungslos-42902382,aktuell,zwingend,Reiche,w,bild,-
+2026-11-02-16-33,3,https://web.de/magazine/sport/formel-1/mercedes-zwoelfjaehrigen-weltmeister-formte-42902666,gesetzt,zwingend,Andrea Kimi Antonelli,m,bild,jung
+2026-11-02-16-33,4,https://web.de/magazine/politik/inland/rassismus-vorwuerfe-waldemar-hartmann-post-elif-eralp-42901960,aktuell,zwingend,"Waldemar Hartmann, Elif Eralp",gemischt,text,-
+2026-11-02-16-33,5,https://web.de/magazine/reise/schoensten-kleinstaedte-europas-deutschsprachige-staedte-42901246,gesetzt,frei,-,-,-,-
+2026-11-02-20-14,1,https://web.de/magazine/politik/inland/deutschland-bundespraesidentin-bekommen-42903520,aktuell,zwingend,Merz,m,bild,-
+2026-11-02-20-14,2,https://web.de/magazine/politik/russland-krieg-ukraine/russland-bombardiert-schule-hilfsausgabe-tote-42903576,aktuell,naheliegend,-,-,-,-
+2026-11-02-20-14,3,https://web.de/magazine/gesundheit/herzinfarkt-fruehwarnzeichen-treten-wochen-41514524,gesetzt,frei,-,-,-,-
+2026-11-02-20-14,4,https://web.de/magazine/unterhaltung/adel/wende-hiby-prozess-gericht-ordnet-freilassung-u-haft-42903464,aktuell,zwingend,Høiby (Sohn),m,text,jung
+2026-11-02-20-14,5,https://web.de/magazine/wissen/psychologie/aphantasie-leben-vorstellungskraft-42902068,gesetzt,frei,-,-,-,-
+2026-11-03-06-13,1,https://web.de/magazine/gesundheit/groesste-mythos-rheuma-verhaengnis-42884644,gesetzt,frei,-,-,-,-
+2026-11-03-06-13,2,https://web.de/magazine/panorama/unfaelle-ungluecke/nadeln-suessigkeiten-kinder-verletzt-faelle-bundeslaendern-42904300,aktuell,naheliegend,Kinder,-,-,jung
+2026-11-03-06-13,3,https://web.de/magazine/regio/hessen/notfallsanitaeter-spricht-kriegsaehnlichen-szenen-42904036,aktuell,naheliegend,Notfallsanitäter,m,text,-
+2026-11-03-06-13,4,https://web.de/magazine/wissen/psychologie/erkennst-verdeckte-narzissten-manipulieren-40148550,gesetzt,frei,Narzissten,-,-,-
+2026-11-03-06-13,5,https://web.de/magazine/unterhaltung/stars/viertes-kind-legt-nachnamen-brad-pitt-42903848,gesetzt,zwingend,Kind von Brad Pitt,unklar,-,jung
+2026-11-03-09-13,1,https://web.de/magazine/politik/wahlen/midterms/midterms-2026-genau-passiert-zwischenwahlen-usa-42862796,gesetzt,naheliegend,-,-,-,-
+2026-11-03-09-13,2,https://web.de/magazine/panorama/verbrechen-vermisste/hackerangriffe-supermaerkte-europa-deutschland-betroffen-42904536,aktuell,naheliegend,-,-,-,-
+2026-11-03-09-13,3,https://web.de/magazine/unterhaltung/stars/harry-potter-hoerbuecher-daniel-bruehl-lord-voldemort-verbindet-42876846,gesetzt,zwingend,Daniel Brühl,m,bild,-
+2026-11-03-09-13,4,https://web.de/magazine/wirtschaft/schaeffler-streicht-tausende-jobs-schliesst-werke-42904574,aktuell,naheliegend,Schaeffler,-,-,-
+2026-11-03-09-13,5,https://web.de/magazine/sport/fussball/international/fussballprofi-erleidet-herzstillstand-foul-42904544,aktuell,zwingend,Spanischer Fußballprofi,m,text,-
+2026-11-03-12-16,1,https://web.de/magazine/politik/inland/petra-pau-fest-ueberzeugt-nsu-trio-42896618,gesetzt,zwingend,Petra Pau,w,bild,-
+2026-11-03-12-16,2,https://web.de/magazine/wirtschaft/trotz-drohungen-peking-eu-winkt-milliarden-uebernahme-42905432,aktuell,naheliegend,"EU, Peking",-,-,-
+2026-11-03-12-16,3,https://web.de/magazine/politik/inland/gruenen-meinung-partei-laedt-mitglieder-42901492,aktuell,naheliegend,Grüne,-,-,-
+2026-11-03-12-16,4,https://web.de/magazine/unterhaltung/tv-shows/melissa-heitmann-bricht-schwangerschaft-langer-ueberlegung-42904868,gesetzt,zwingend,Melissa Heitmann,w,bild,-
+2026-11-03-12-16,5,https://web.de/magazine/sport/fussball/international/fassungslosigkeit-tod-jesus-de-miguel-42905074,aktuell,zwingend,Jesus de Miguel,m,bild,-
+2026-11-03-16-14,1,https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-berlin-merz-ukraine-versprechen-42905976,aktuell,zwingend,"Merz, Selenskyj",m,bild,-
+2026-11-03-16-14,2,https://web.de/magazine/wissen/natur-umwelt/pure-arroganz-rodungs-skandal-google-steckt-42900996,gesetzt,naheliegend,Google,-,-,-
+2026-11-03-16-14,3,https://web.de/magazine/wirtschaft/renten-steigen-ab-2027-42906810,aktuell,frei,Rentner,-,-,alt
+2026-11-03-16-14,4,https://web.de/magazine/auto/gefaehrlichste-stunde-42904186,gesetzt,frei,-,-,-,-
+2026-11-03-16-14,5,https://web.de/magazine/sport/fussball/international/fussballer-stirbt-foul-ermittelt-polizei-42906228,aktuell,zwingend,de Miguel,m,bild,-
+2026-11-03-20-13,1,https://web.de/magazine/gesundheit/adhs-medikamente-lebenserwartung-daten-zeigen--42901490,gesetzt,frei,-,-,-,-
+2026-11-03-20-13,2,https://web.de/magazine/sport/fussball/champions-league/koenigsklassen-konferenz-live-ticker-41303232,aktuell,zwingend,Neuer,m,bild,-
+2026-11-03-20-13,3,https://web.de/magazine/politik/us-politik/trump-kuendigt-milliardenschwerer-hilfen-israel-42907366,aktuell,zwingend,Trump,m,bild,alt
+2026-11-03-20-13,4,https://web.de/magazine/wirtschaft/trotz-krise-vw-streicht-huerden-manager-boni-42905286,aktuell,naheliegend,VW-Manager,m,text,-
+2026-11-03-20-13,5,https://web.de/magazine/politik/inland/schlimmsten-sorge-kinder-42906218,aktuell,zwingend,Özdemir,m,bild,-
+2026-11-04-06-13,1,https://web.de/magazine/politik/wahlen/midterms/midterms-live-blog-demokraten-uebernehmen-senat-mehrheit-42905508,aktuell,naheliegend,Demokraten,-,-,-
+2026-11-04-06-13,2,https://web.de/magazine/politik/wahlen/midterms/republikaner-hart-abgestraft-trump-schuldigen-42907756,aktuell,zwingend,Trump,m,bekannt,-
+2026-11-04-06-13,3,https://web.de/magazine/politik/politische-talkshows/weimer-warnt-maischberger-gefahr-deutschland-ohren-fliegt-42907962,aktuell,zwingend,Weimer,m,bild,-
+2026-11-04-06-13,4,https://web.de/magazine/sport/fussball/champions-league/lennart-karl-antwortet-kritik-loest-naechste-debatte-42908028,aktuell,zwingend,Lennart Karl,m,bild,jung
+2026-11-04-06-13,5,https://web.de/magazine/unterhaltung/stars/brigitte-bardot-rechnete-tod-lebenspartner-42908276,gesetzt,zwingend,"Brigitte Bardot, Lebenspartner",gemischt,text,alt
+2026-11-04-09-13,1,https://web.de/magazine/politik/wahlen/midterms/midterms-2026-klatsche-trump-demokraten-gerechnet-42908568,aktuell,naheliegend,"Demokraten, Trump",m,bekannt,-
+2026-11-04-09-13,2,https://web.de/magazine/politik/wahlen/midterms/midterms-live-linker-kandidat-el-sayed-gewinnt-senatswahl-michigan-42905508,aktuell,zwingend,El-Sayed,m,bild,-
+2026-11-04-09-13,3,https://web.de/magazine/politik/wahlen/midterms/beenden-demokraten-siege-trumps-ego-show-42908510,aktuell,zwingend,Trump,m,bild,alt
+2026-11-04-09-13,4,https://web.de/magazine/gesundheit/sterbezahlen-gebaermutterhalskrebs-stark-42905042,gesetzt,frei,-,-,-,-
+2026-11-04-09-13,5,https://web.de/magazine/unterhaltung/stars/szene-schockierten-worte-vorausgesehen-42905136,gesetzt,zwingend,Oriana Schrage,w,bild,-
+2026-11-04-12-16,1,https://web.de/magazine/politik/wahlen/midterms/midterms-live-trump-droht-ultimativer-vetos-42905508,aktuell,zwingend,Trump,m,bild,alt
+2026-11-04-12-16,2,https://web.de/magazine/politik/wahlen/midterms/trump-mehrheit-senat-42908344,aktuell,naheliegend,Wahlsieger*innen,-,-,-
+2026-11-04-12-16,3,https://web.de/magazine/unterhaltung/kultur/janosch-verzauberte-millionen-kinder-eigene-kindheit-unfassbar-hart-42909680,gesetzt,zwingend,Janosch,m,bild,alt
+2026-11-04-12-16,4,https://web.de/magazine/sport/fussball/international/ronaldo-kontert-kritik-ex-trainers-satz-42909930,gesetzt,zwingend,"Ronaldo, ten Hag",m,bild,-
+2026-11-04-12-16,5,https://web.de/magazine/panorama/verbrechen-vermisste/totes-kind-hotelzimmer-muenchen-entdeckt-42909874,aktuell,naheliegend,Kind,-,-,jung
+2026-11-04-16-15,1,https://web.de/magazine/politik/wahlen/midterms/folgen-midterms-blaue-tsunami-bringt-schwierige-mehrheiten-42910494,aktuell,naheliegend,-,-,-,-
+2026-11-04-16-15,2,https://web.de/magazine/politik/wahlen/midterms/zukuenftige-gouverneurinnen-us-geschichte-42908988,aktuell,zwingend,Gouverneurinnen,w,text,-
+2026-11-04-16-15,3,https://web.de/magazine/politik/inland/siegmund-bekommt-ministerpraesidentenwahl-moeglicherweise-konkurrenz-42910272,aktuell,zwingend,"Siegmund, Gegenkandidatin",gemischt,text,-
+2026-11-04-16-15,4,https://web.de/magazine/panorama/verbrechen-vermisste/manipulierte-halloween-suessigkeiten-polizei-vermutung-ausloeser-42909222,aktuell,naheliegend,-,-,-,-
+2026-11-04-16-15,5,https://web.de/magazine/panorama/menschen-schicksale/gedaechtnis-strandet-flughafen-raetsel-neapel-scheint-geloest-42905114,aktuell,zwingend,Mann ohne Gedächtnis,m,text,-
+2026-11-04-20-14,1,https://web.de/magazine/politik/wahlen/midterms/midterms-live-jd-vance-rechnet-trumps-iran-politik--42905508,aktuell,zwingend,"JD Vance, Trump",m,bild,-
+2026-11-04-20-14,2,https://web.de/magazine/politik/wahlen/midterms/praesidentschaftswahlkampf-beginnt-trump-folgen-42909408,gesetzt,naheliegend,mögliche Nachfolger,-,-,-
+2026-11-04-20-14,3,https://web.de/magazine/sport/fussball/champions-league/konferenz-koenigsklasse-live-ticker-41303232,aktuell,naheliegend,"BVB, Betis",-,-,-
+2026-11-04-20-14,4,https://web.de/magazine/panorama/verbrechen-vermisste/manipulierte-halloween-suessigkeiten-polizei-verdacht-42909222,aktuell,naheliegend,-,-,-,-
+2026-11-04-20-14,5,https://web.de/magazine/unterhaltung/adel/trauer-antoine-de-massy-fuerst-albert-familie-abschied-42912314,aktuell,zwingend,"Antoine de Massy, Fürst Albert",m,text,-
+2026-11-05-06-13,1,https://web.de/magazine/politik/inland/hubert-aiwanger-tot-hotelzimmer-gefunden-ermittlungsverfahren-eingeleitet-42912902,aktuell,zwingend,Hubert Aiwanger,m,bild,-
+2026-11-05-06-13,2,https://web.de/magazine/politik/wahlen/midterms/armin-laschet-midterms-maga-trend-aufzuhalten-42911622,aktuell,zwingend,Armin Laschet,m,bild,alt
+2026-11-05-06-13,3,https://web.de/magazine/politik/politische-talkshows/faellt-trump-guttenberg-erklaert-maischberger-vances-machtkalkuel-42913612,aktuell,zwingend,"Zu Guttenberg, Vance, Trump",m,bild,-
+2026-11-05-06-13,4,https://web.de/magazine/sport/fussball/champions-league/neuling-feiert-91-gala-champions-league-42912816,aktuell,naheliegend,Arsenal,-,-,-
+2026-11-05-06-13,5,https://web.de/magazine/unterhaltung/adel/britische-royals/wendung-missbrauchs-meghans-vater-42913876,aktuell,zwingend,Meghans Vater,m,text,alt
+2026-11-05-09-14,1,https://web.de/magazine/politik/inland/hubert-aiwanger-tot-hotel-gefunden-raetsel-todesursache-42912902,aktuell,zwingend,Hubert Aiwanger,m,bild,-
+2026-11-05-09-14,2,https://web.de/magazine/wirtschaft/dax-springt-rekordhoch-42914326,aktuell,frei,-,-,-,-
+2026-11-05-09-14,3,https://web.de/magazine/politik/videos/wahlen/midterms/vance-rechnet-trumps-iran-krieg-us-praesident-prompt-42913324,aktuell,zwingend,"Vance, Trump",m,bild,-
+2026-11-05-09-14,4,https://web.de/magazine/sport/fussball/bundesliga/fc-bayern/kane-verlaengert-bayern-formuliert-grosses-ziel-42914148,aktuell,zwingend,Kane,m,bild,-
+2026-11-05-09-14,5,https://web.de/magazine/unterhaltung/stars/reality-star-vergewaltigung-show-partnerin-verurteilt-42913800,aktuell,zwingend,"Yasin Mohamed, Show-Partnerin",gemischt,text,-
+2026-11-05-12-19,1,https://web.de/magazine/politik/wahlen/midterms/trump-schlappe-deutschland-bedeutet-42911644,aktuell,naheliegend,Trump,m,bekannt,-
+2026-11-05-12-19,2,https://web.de/magazine/sport/fussball/nationalmannschaft/bundestrainer-klopp-riesen-ueberraschung-kader-37926680,aktuell,zwingend,Klopp,m,bild,-
+2026-11-05-12-19,3,https://web.de/magazine/sport/fussball/international/cristiano-ronaldo-beendet-karriere-portugals-nationalteam-42914948,aktuell,zwingend,Ronaldo,m,bild,-
+2026-11-05-12-19,4,https://web.de/magazine/unterhaltung/stars/hubert-aiwanger-tanja-schweiger-liebe-abseits-oeffentlichkeit-42914422,gesetzt,zwingend,"Hubert Aiwanger, Tanja Schweiger",gemischt,text,-
+2026-11-05-12-19,5,https://web.de/magazine/gesundheit/befund-ausrufezeichen-verdient-koffein-studie-alarmiert-mediziner-42905942,gesetzt,frei,-,-,-,-
+2026-11-05-16-16,1,https://web.de/magazine/politik/wahlen/midterms/rip-maga-trumps-partei-abstand-praesidenten-42913450,aktuell,zwingend,Trump,m,bild,alt
+2026-11-05-16-16,2,https://web.de/magazine/panorama/verbrechen-vermisste/serie-bombendrohungen-stoert-europaeischen-flugverkehr-42914934,aktuell,naheliegend,-,-,-,-
+2026-11-05-16-16,3,https://web.de/magazine/politik/inland/anzeichen-fremdverschulden-aiwangers-tod-42912902,aktuell,zwingend,Aiwanger,m,bild,-
+2026-11-05-16-16,4,https://web.de/magazine/unterhaltung/stars/russell-brand-vergewaltigung-schuldig-gesprochen-42916198,aktuell,zwingend,Russell Brand,m,bild,-
+2026-11-05-16-16,5,https://web.de/magazine/panorama/verbrechen-vermisste/17-jaehrige-zugspitze-zurueckgelassen-ermittlungen-begleiter-42915108,aktuell,naheliegend,"17-Jährige, Begleiter",gemischt,text,jung
+2026-11-05-20-13,1,https://web.de/magazine/politik/russland-krieg-ukraine/polens-ostgrenze-waechst-unbehagen-42916182,gesetzt,naheliegend,-,-,-,-
+2026-11-05-20-13,2,https://web.de/magazine/gesundheit/omega-3-praeparate-krebs-grund-sorge-42905790,gesetzt,frei,-,-,-,-
+2026-11-05-20-13,3,https://web.de/magazine/politik/inland/parteien-vertrauen-junge-menschen-42917228,gesetzt,frei,junge Menschen,-,-,jung
+2026-11-05-20-13,4,https://web.de/magazine/sport/fussball/europa-league/bayer-leverkusen-olympique-marseille-41831922,aktuell,naheliegend,"Leverkusen, Marseille",-,-,-
+2026-11-05-20-13,5,https://web.de/magazine/sport/fussball/international/aera-42915784,aktuell,zwingend,Ronaldo,m,bild,-
+2026-11-06-06-14,1,https://web.de/magazine/politik/russland-krieg-ukraine/trump-kuendigt-grosses-abkommen-europa-42917452,aktuell,zwingend,Trump,m,bild,alt
+2026-11-06-06-14,2,https://web.de/magazine/politik/politische-talkshows/friedrich-merz-voll-versemmelt-streit-us-politk-42917876,aktuell,zwingend,Merz,m,bekannt,-
+2026-11-06-06-14,3,https://web.de/magazine/politik/inland/kubicki-stellt-politisches-ultimatum-fdp-42917478,aktuell,zwingend,Kubicki,m,bild,alt
+2026-11-06-06-14,4,https://web.de/magazine/unterhaltung/adel/britische-royals/prinz-william-prinz-george-brechen-fussball-alter-royaler-regel-42917446,gesetzt,zwingend,"Prinz William, Prinz George",m,text,-
+2026-11-06-06-14,5,https://web.de/magazine/ratgeber/job-gehalt/brueckentage-chef-verweigern-42911838,gesetzt,frei,Chef,m,text,-
+2026-11-06-09-14,1,https://web.de/magazine/politik/wahlen/midterms/republikaner-rebellieren-trump-42917762,aktuell,zwingend,Trump,m,bild,alt
+2026-11-06-09-14,2,https://web.de/magazine/politik/inland/aiwangers-tod-stellt-waehler-schwierige-zukunftsfrage-42917676,aktuell,zwingend,Aiwanger,m,bild,-
+2026-11-06-09-14,3,https://web.de/magazine/politik/politische-talkshows/politberater-warnt-lanz-brandmauer-gescheitert-42917860,aktuell,naheliegend,Politberater,m,text,-
+2026-11-06-09-14,4,https://web.de/magazine/sport/fussball/international/cristiano-ronaldo-hoert-aera-42915612,gesetzt,zwingend,Ronaldo,m,bild,-
+2026-11-06-09-14,5,https://web.de/magazine/unterhaltung/stars/bericht-enthuellt-details-tod-breaking-bad-star-rj-mitte-42918030,aktuell,zwingend,RJ Mitte,m,bild,-
+2026-11-06-12-18,1,https://web.de/magazine/wirtschaft/absturz-tech-aktien-platzt-ki-blase-42917592,aktuell,frei,-,-,-,-
+2026-11-06-12-18,2,https://web.de/magazine/politik/inland/volker-beck-bricht-claudia-roth-42918540,aktuell,zwingend,"Volker Beck, Claudia Roth",gemischt,text,-
+2026-11-06-12-18,3,https://web.de/magazine/wissen/klima/klimaforscher-warnt-pfad-unbeherrschbare-zukunft-42918664,aktuell,frei,Klimaforscher,m,text,-
+2026-11-06-12-18,4,https://web.de/magazine/sport/fussball/international/infantino-benutzte-diplomatische-privilegien-toechter-hunde-42918704,aktuell,zwingend,"Infantino, Töchter",gemischt,text,-
+2026-11-06-12-18,5,https://web.de/magazine/unterhaltung/stars/bushido-erfuhr-30-jahren-familiengeheimnis-42918640,gesetzt,zwingend,Bushido,m,bild,-
+2026-11-06-16-15,1,https://web.de/magazine/politik/inland/bundespraesidentin-merz-aigner-welle-stoppen-42919852,aktuell,zwingend,"Aigner, Merz",gemischt,bekannt,-
+2026-11-06-16-15,2,https://web.de/magazine/wissen/klima/gruene-lunge-erde-atemnot-42910288,gesetzt,frei,-,-,-,-
+2026-11-06-16-15,3,https://web.de/magazine/unterhaltung/stars/monika-gruber-kritisiert-reaktionen-hubert-aiwangers-tod-42919598,aktuell,zwingend,"Monika Gruber, Aiwanger",gemischt,text,-
+2026-11-06-16-15,4,https://web.de/magazine/panorama/verbrechen-vermisste/13-jaehrige-lisa-t-berlin-tagen-vermisst-42920078,aktuell,zwingend,Lisa T.,w,text,jung
+2026-11-06-16-15,5,https://web.de/magazine/ratgeber/essen-trinken/forschungsteam-entwickelt-ernaehrungspyramide-aendert-42918522,gesetzt,frei,Forschungsteam,-,-,-
+2026-11-06-20-14,1,https://web.de/magazine/politik/inland/fuehrerscheinreform-beschlossen-fahrschueler-sparen-42918306,aktuell,naheliegend,-,-,-,-
+2026-11-06-20-14,2,https://web.de/magazine/politik/us-politik/trumps-stabschefin-susie-wiles-raeumt-posten-42921184,aktuell,zwingend,Susie Wiles,w,bild,alt
+2026-11-06-20-14,3,https://web.de/magazine/unterhaltung/adel/britische-royals/herzogin-meghans-vater-thomas-markle-usa-festgenommen-42920768,aktuell,zwingend,Thomas Markle,m,bild,alt
+2026-11-06-20-14,4,https://web.de/magazine/sport/fussball/bundesliga/bundesliga-live-ticker-hamburg-gladbach-41292002,aktuell,naheliegend,"Hamburg, Gladbach",-,-,-
+2026-11-06-20-14,5,https://web.de/magazine/panorama/verbrechen-vermisste/sektenfuehrer-mordes-190-kindern-kenia-verurteilt-42919564,aktuell,zwingend,Sektenführer,m,text,-
+2026-11-07-06-14,1,https://web.de/magazine/politik/wahlen/bundespraesidentenwahl/aigner-solls-merz-hagelt-kritik-amtes-unwuerdig-42921658,aktuell,zwingend,"Aigner, Merz",gemischt,bekannt,-
+2026-11-07-06-14,2,https://web.de/magazine/politik/inland/grossdemonstration-frankfurt-42921556,aktuell,naheliegend,Umstrittener Politiker,m,text,-
+2026-11-07-06-14,3,https://web.de/magazine/panorama/aus-aller-welt/deutschland/vogelgrippe-breitet-risikostufen-erhoeht-42921604,aktuell,frei,-,-,-,-
+2026-11-07-06-14,4,https://web.de/magazine/wissen/geschichte/grieche-herodot-recht-sibirien-fund-bestaetigt-legende-42919114,gesetzt,frei,Herodot,m,text,-
+2026-11-07-06-14,5,https://web.de/magazine/unterhaltung/tv-shows/daniela-katzenberger-erfuellt-alten-playboy-traum-42919862,gesetzt,zwingend,Daniela Katzenberger,w,bild,-
+2026-11-07-09-13,1,https://web.de/magazine/politik/wahlen/bundespraesidentenwahl/aigner-solls-merz-hagelt-kritik-amtes-unwuerdig-42921658,aktuell,zwingend,"Aigner, Merz",gemischt,bekannt,-
+2026-11-07-09-13,2,https://web.de/magazine/unterhaltung/tv-shows/boehmermanns-zdf-magazin-royale-selenskyj-persoenlich-42921832,gesetzt,zwingend,"Selenskyj, Böhmermann",m,bild,-
+2026-11-07-09-13,3,https://web.de/magazine/politik/inland/pistorius-wehrpflicht-entwarnung-42921936,aktuell,zwingend,Pistorius,m,bild,alt
+2026-11-07-09-13,4,https://web.de/magazine/unterhaltung/filme-serien-kino/sensation-james-bond-suche-robert-pattinson-spricht-rolle-42921930,aktuell,zwingend,Hollywoodstar,unklar,-,-
+2026-11-07-09-13,5,https://web.de/magazine/unterhaltung/tv-shows/daniela-katzenberger-erfuellt-alten-playboy-traum-42919862,gesetzt,zwingend,Daniela Katzenberger,w,bild,-
+2026-11-07-12-13,1,https://web.de/magazine/politik/wahlen/midterms/america-first-praesident-vance-distanz-trump-42921894,aktuell,zwingend,"Vance, Trump",m,bild,-
+2026-11-07-12-13,2,https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-schiesst-klitschko-kontert-deutlichen-worten-42922062,aktuell,zwingend,"Selenskyj, Klitschko",m,bild,-
+2026-11-07-12-13,3,https://web.de/magazine/wissen/wissenschaft-technik/zolgensma-tumore-kindern-millionenspritze-fda-ermittelt-42922118,aktuell,naheliegend,"Kinder, FDA",-,-,jung
+2026-11-07-12-13,4,https://web.de/magazine/panorama/verbrechen-vermisste/100-beamte-13-jaehriger-lisa-t-42922018,aktuell,zwingend,Lisa T.,w,text,jung
+2026-11-07-12-13,5,https://web.de/magazine/unterhaltung/stars/katja-burkard-kinder-verlobung-stinksauer-42922120,gesetzt,zwingend,"Katja Burkard, Hans Mahr",gemischt,text,-
+2026-11-07-16-13,1,https://web.de/magazine/panorama/verbrechen-vermisste/tote-verletzte-schuessen-krakau-42922894,aktuell,naheliegend,-,-,-,-
+2026-11-07-16-13,2,https://web.de/magazine/sport/fussball/bundesliga/bayern-dortmund-fernduell-spitze-41292002,aktuell,naheliegend,"Elversberg, Dortmund, Bayern",-,-,-
+2026-11-07-16-13,3,https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-nennt-trumps-friedensplan-gefaehrlich-42922466,aktuell,zwingend,"Selenskyj, Trump",m,bild,-
+2026-11-07-16-13,4,https://web.de/magazine/panorama/verbrechen-vermisste/140-beamte-13-jaehriger-lisa-t-42922018,aktuell,zwingend,Lisa T.,w,text,jung
+2026-11-07-16-13,5,https://web.de/magazine/unterhaltung/stars/harry-potter-star-bonnie-wright-baby-sechsmal-krankenhaus-42922876,gesetzt,zwingend,"Bonnie Wright, Sohn",gemischt,text,-
+2026-11-07-20-15,1,https://web.de/magazine/politik/us-politik/trump-stephen-miller-ideologen-hardliner-42921962,aktuell,zwingend,"Trump, Stephen Miller",m,bild,-
+2026-11-07-20-15,2,https://web.de/magazine/panorama/verbrechen-vermisste/schuetze-krakau-radikale-ansichten-vertreten-42922894,aktuell,zwingend,Schütze von Krakau,m,text,-
+2026-11-07-20-15,3,https://web.de/magazine/panorama/verbrechen-vermisste/vermisste-13-jaehrige-lisa-ermittlungen-kapitalverbrechens-42922018,aktuell,zwingend,Lisa,w,text,jung
+2026-11-07-20-15,4,https://web.de/magazine/sport/fussball/2-liga/stehts-2-liga-41235426,aktuell,naheliegend,"Hertha, Wolfsburg",-,-,-
+2026-11-07-20-15,5,https://web.de/magazine/unterhaltung/filme-serien-kino/jamie-campbell-bower-celeborn-ringe-42919868,gesetzt,zwingend,Jamie Campbell Bower,m,bild,-
+2026-11-08-06-13,1,https://web.de/magazine/panorama/verbrechen-vermisste/todesschuetze-krakau-groesseres-massaker-geplant-42923818,aktuell,zwingend,Todesschütze,m,text,-
+2026-11-08-06-13,2,https://web.de/magazine/politik/us-politik/drohung-demokraten-trump-kampfsportler-pressesprecher-42923858,aktuell,zwingend,"Trump, Dana White",m,bild,alt
+2026-11-08-06-13,3,https://web.de/magazine/wirtschaft/videos/vw-leitet-untersuchung-umstrittenem-trump-auftritt-doellners-42923538,aktuell,zwingend,"Döllner, Trump",m,bild,-
+2026-11-08-06-13,4,https://web.de/magazine/sport/fussball/bundesliga/nee-ciao-fuellkrug-bricht-zdf-interview-42923470,aktuell,zwingend,Füllkrug,m,bild,-
+2026-11-08-06-13,5,https://web.de/magazine/ratgeber/haus-garten/stellen-versteckt-schimmel-42868438,gesetzt,frei,-,-,-,-
+2026-11-08-09-13,1,https://web.de/magazine/panorama/verbrechen-vermisste/todesschuetze-krakau-toetete-engste-familie-42923818,aktuell,zwingend,Todesschütze,m,text,-
+2026-11-08-09-13,2,https://web.de/magazine/politik/us-politik/dana-white-trump-ungewoehnlichen-kandidaten-pressesprecher-42923858,aktuell,zwingend,Trump,m,bild,alt
+2026-11-08-09-13,3,https://web.de/magazine/sport/fussball/bundesliga/nee-ciao-fuellkrug-bricht-zdf-interview-42923470,aktuell,zwingend,Füllkrug,m,bild,-
+2026-11-08-09-13,4,https://web.de/magazine/sport/fussball/international/teneriffa-traenen-abschied-jesus-de-miguel-kapitaen-ringt-fassung-42923312,aktuell,zwingend,"Jesús de Miguel, Kapitän",m,text,-
+2026-11-08-09-13,5,https://web.de/magazine/ratgeber/haus-garten/waesche-trocknen-herbst-fehler-gilt-vermeiden-42860626,gesetzt,frei,-,-,-,-
+2026-11-08-12-13,1,https://web.de/magazine/politik/krakau-wissen--42924558,aktuell,naheliegend,-,-,-,-
+2026-11-08-12-13,2,https://web.de/magazine/politik/us-politik/erpressung-hoechster-ebene-trump-droht-demokraten-wahl-42923556,aktuell,zwingend,Trump,m,bild,alt
+2026-11-08-12-13,3,https://web.de/magazine/unterhaltung/stars/ilse-aigner-bundespraesidentin-hape-kerkeling-meldet-wort-42924184,aktuell,zwingend,"Ilse Aigner, Hape Kerkeling",gemischt,text,-
+2026-11-08-12-13,4,https://web.de/magazine/sport/fussball/bundesliga/borussia-dortmund/scharfe-kritik-felix-nmechas-torjubel-42924402,aktuell,zwingend,Felix Nmecha,m,bild,jung
+2026-11-08-12-13,5,https://web.de/magazine/unterhaltung/stars/deutscher-sportpresseball-laura-wontorra-zeigt-babybauch-42924566,gesetzt,zwingend,Laura Wontorra,w,bild,-
+2026-11-08-16-13,1,https://web.de/magazine/wissen/psychologie/nachrichten-hoffnung-42914234,gesetzt,frei,-,-,-,-
+2026-11-08-16-13,2,https://web.de/magazine/politik/inland/tauscht-deutschlandflagge-bundestag-palaestinafahne-42924794,aktuell,naheliegend,Mann,m,text,-
+2026-11-08-16-13,3,https://web.de/magazine/sport/fussball/bundesliga/bundesliga-live-ticker-koeln-leverkusen-41292002,aktuell,naheliegend,Köln,-,-,-
+2026-11-08-16-13,4,https://web.de/magazine/panorama/aus-aller-welt/deutschland/schloss-euro-verkaufen-angebot-haken-42925092,gesetzt,frei,-,-,-,-
+2026-11-08-16-13,5,https://web.de/magazine/unterhaltung/stars/alanis-morissette-outet-pansexuell-42924660,gesetzt,zwingend,Alanis Morissette,w,bild,-
+2026-11-08-20-13,1,https://web.de/magazine/panorama/verbrechen-vermisste/vermisste-schuelerin-lisa-tot-gefunden-verdaechtiger-gefasst-42925318,aktuell,zwingend,"Schülerin Lisa, Verdächtiger",gemischt,text,jung
+2026-11-08-20-13,2,https://web.de/magazine/politik/inland/merz-aigner-bundespraesidentin-42925496,aktuell,zwingend,"Merz, Aigner",gemischt,bekannt,-
+2026-11-08-20-13,3,https://web.de/magazine/politik/nahostkonflikt/trump-angriffe-iran-gespraechen-unwahrscheinlich-42925480,aktuell,zwingend,Trump,m,bild,alt
+2026-11-08-20-13,4,https://web.de/magazine/sport/fussball/bundesliga/bundesliga-live-ticker-hoffenheim-schalke-41292002,aktuell,naheliegend,"Schalke, Hoffenheim",-,-,-
+2026-11-08-20-13,5,https://web.de/magazine/ratgeber/finanzen-verbraucher/angehoerige-bestattung-ausschliessen-42890294,gesetzt,frei,Angehörige,-,-,-
+2026-11-09-06-20,1,https://web.de/magazine/politik/polizei-todesschuetze-krakau-tot-42926202,aktuell,zwingend,Todesschütze,m,text,-
+2026-11-09-06-20,2,https://web.de/magazine/panorama/verbrechen-vermisste/vermisste-schuelerin-lisa-tot-gefunden-verdaechtiger-gefasst-42925318,aktuell,zwingend,"Schülerin Lisa, Verdächtiger",gemischt,text,jung
+2026-11-09-06-20,3,https://web.de/magazine/wirtschaft/affaere-nvidia-chefs-moeglicher-spionin-erschuettert-tech-industrie-42925598,aktuell,zwingend,"Huang, Spionin",gemischt,text,-
+2026-11-09-06-20,4,https://web.de/magazine/politik/politische-talkshows/ex-kommunikationschef-weissen-hauses-besorgniserregendes-zeichen-42926016,aktuell,naheliegend,Ex-Kommunikationschef,m,text,-
+2026-11-09-06-20,5,https://web.de/magazine/liebe-partnerschaft/art-streiten-namen-42875196,gesetzt,frei,-,-,-,-
+2026-11-09-09-14,1,https://web.de/magazine/politik/polizei-todesschuetze-krakau-tot-42926202,aktuell,zwingend,Todesschütze,m,text,-
+2026-11-09-09-14,2,https://web.de/magazine/wirtschaft/wirbel-affaere-nvidia-chefs-china-weist-spionagevorwurf-zurueck-42925598,aktuell,zwingend,Huang,m,bild,alt
+2026-11-09-09-14,3,https://web.de/magazine/panorama/verbrechen-vermisste/vermisste-schuelerin-lisa-tot-gefunden-verdaechtiger-gefasst-42925318,aktuell,zwingend,"Schülerin Lisa, Verdächtiger",gemischt,text,jung
+2026-11-09-09-14,4,https://web.de/magazine/politik/politische-talkshows/ex-kommunikationschef-weissen-hauses-besorgniserregendes-zeichen-42926016,aktuell,naheliegend,Ex-Kommunikationschef,m,text,-
+2026-11-09-09-14,5,https://web.de/magazine/liebe-partnerschaft/art-streiten-namen-42875196,gesetzt,frei,-,-,-,-
+2026-11-09-12-20,1,https://web.de/magazine/ratgeber/job-gehalt/realitaetsschock-studium-sozialarbeiter-ausbrennen-42916148,gesetzt,frei,Sozialarbeiter,-,-,jung
+2026-11-09-12-20,2,https://web.de/magazine/sport/fussball/bundesliga/fc-bayern/hoeness-stiftet-unruhe-fc-bayern-42926214,aktuell,zwingend,Hoeneß,m,bild,alt
+2026-11-09-12-20,3,https://web.de/magazine/panorama/verbrechen-vermisste/obduktion-lisa-hinweise-liefern-42925318,aktuell,zwingend,"Lisa, Verdächtiger",gemischt,text,jung
+2026-11-09-12-20,4,https://web.de/magazine/unterhaltung/filme-serien-kino/tatort/tatort-zuerich-krimi-vergessen-42926750,gesetzt,naheliegend,-,-,-,-
+2026-11-09-12-20,5,https://web.de/magazine/sport/olympia/sommer/olympiasiegerin-schurotschkina-schwebt-brand-lebensgefahr-42927200,aktuell,zwingend,Olympiasiegerin,w,text,-
+2026-11-09-16-17,1,https://web.de/magazine/wirtschaft/nvidia-ceo-jensen-huang-affaere-gigantischen-folgen-42926830,aktuell,zwingend,Jensen Huang,m,bild,alt
+2026-11-09-16-17,2,https://web.de/magazine/politik/inland/merz-praesentiert-aigner-erlaubt-scherz-kosten-42928084,aktuell,zwingend,"Merz, Aigner",gemischt,bekannt,-
+2026-11-09-16-17,3,https://web.de/magazine/unterhaltung/stars/russell-brand-jahren-haft-verurteilt-42928144,aktuell,zwingend,Russell Brand,m,bild,-
+2026-11-09-16-17,4,https://web.de/magazine/sport/fussball/bundesliga/fc-bayern/manuel-bringt-fc-bayern-schwierige-situation-42926652,aktuell,zwingend,Manuel Neuer,m,bild,-
+2026-11-09-16-17,5,https://web.de/magazine/panorama/unfaelle-ungluecke/kreuzfahrt-pianist-ueberlebt-stunden-pazifik-42927458,aktuell,naheliegend,Kreuzfahrt-Pianist,m,text,-
+2026-11-09-20-14,1,https://web.de/magazine/politik/us-politik/hegseth-kurz-amtsenthebungsverfahren-42929162,aktuell,zwingend,Hegseth,m,bild,-
+2026-11-09-20-14,2,https://web.de/magazine/politik/russland-krieg-ukraine/datenleck-offenbart-erstmals-ausmass-russischer-verluste-42927142,aktuell,naheliegend,russische Soldaten,-,-,-
+2026-11-09-20-14,3,https://web.de/magazine/politik/inland/rechtsextreme-instagram-nachwuchs-rekrutieren-42918708,gesetzt,naheliegend,Jugendliche,-,-,jung
+2026-11-09-20-14,4,https://web.de/magazine/panorama/verbrechen-vermisste/ermittler-getoetete-13-jaehrige-lisa-verdaechtiger-kannten-42926820,aktuell,zwingend,"Lisa, Verdächtiger",gemischt,text,jung
+2026-11-09-20-14,5,https://web.de/magazine/unterhaltung/stars/form-lebens-andrea-kiewel-15-kilo-abgenommen-42928998,gesetzt,zwingend,Andrea Kiewel,w,bild,-
+2026-11-10-06-18,1,https://web.de/magazine/politik/russland-krieg-ukraine/ukraine-verhandlungen-us-vermittlung-erwarten-42929674,aktuell,naheliegend,"Kiew, Moskau, USA",-,-,-
+2026-11-10-06-18,2,https://web.de/magazine/politik/inland/spd-gesetzlichen-schutz-krebsueberlebenden-42927762,aktuell,frei,Krebsüberlebende,-,-,-
+2026-11-10-06-18,3,https://web.de/magazine/panorama/verbrechen-vermisste/verdaechtiger-lisa-polizeibekannt-42929398,aktuell,zwingend,"Verdächtiger, Lisa",gemischt,text,jung
+2026-11-10-06-18,4,https://web.de/magazine/politik/aiwangers-partnerin-meldet-todesnachricht-erstmals-wort-42929364,aktuell,zwingend,"Tanja Schweiger, Aiwanger",gemischt,text,-
+2026-11-10-06-18,5,https://web.de/magazine/ratgeber/kind-familie/suesses-sammeln-martinsumzug-raet-polizei-eltern-42929568,gesetzt,frei,"Kinder, Eltern",-,-,jung
+2026-11-10-09-14,1,https://web.de/magazine/politik/inland/facharzttermine-bezahlung-steckt-dahinter-42925280,aktuell,frei,-,-,-,-
+2026-11-10-09-14,2,https://web.de/magazine/politik/inland/spd-gesetzlichen-schutz-krebsueberlebenden-42927762,aktuell,frei,Krebsüberlebende,-,-,-
+2026-11-10-09-14,3,https://web.de/magazine/panorama/verbrechen-vermisste/massagesitz-gerichtssaal-patricia-schlesinger-42784980,aktuell,zwingend,Patricia Schlesinger,w,bild,-
+2026-11-10-09-14,4,https://web.de/magazine/politik/aiwangers-partnerin-meldet-erstmals-oeffentlich-wort-42929364,aktuell,zwingend,Aiwangers Partnerin,w,text,-
+2026-11-10-09-14,5,https://web.de/magazine/sport/fussball/bundesliga/borussia-dortmund/aeussert-nmecha-umstrittenen-kronen-jubel-42929782,aktuell,zwingend,"Nmecha, Klopp",m,bild,jung
+2026-11-10-12-17,1,https://web.de/magazine/panorama/verbrechen-vermisste/hoechststrafe-gina-h-mordes-fabian-42930772,aktuell,zwingend,"Gina H., Fabian",gemischt,text,-
+2026-11-10-12-17,2,https://web.de/magazine/politik/inland/wofuer-bundesregierung-2027-geld-42930598,aktuell,naheliegend,Bundesregierung,-,-,-
+2026-11-10-12-17,3,https://web.de/magazine/panorama/aus-aller-welt/deutschland/verletzte-schuessen-hafencity-elphi-teils-geraeumt-42930420,aktuell,naheliegend,-,-,-,-
+2026-11-10-12-17,4,https://web.de/magazine/sport/fussball/theologe-fussball-missionsfeld-gruselt-bisschen-41396802,aktuell,zwingend,"Nmecha, Theologe",m,text,-
+2026-11-10-12-17,5,https://web.de/magazine/sport/fussball/robert-enkes-witwe-spricht-erstmals-stunden-42930372,gesetzt,zwingend,"Robert Enke, Witwe",gemischt,text,-
+2026-11-10-16-16,1,https://web.de/magazine/politik/inland/bundesregierung-studierende-stich-laesst-42926978,gesetzt,frei,Studierende,-,-,jung
+2026-11-10-16-16,2,https://web.de/magazine/politik/inland/klingbeil-beliebte-steuerklassen-ehepaare-kippen-42931426,aktuell,zwingend,Klingbeil,m,bild,-
+2026-11-10-16-16,3,https://web.de/magazine/sport/fussball/christian-lell-deutschland-gebrochen-42928160,gesetzt,zwingend,Christian Lell,m,bild,-
+2026-11-10-16-16,4,https://web.de/magazine/panorama/verbrechen-vermisste/deutlichen-worten-gina-h-raeumt-richter-zweifel-42930772,aktuell,zwingend,"Gina H., Richter",gemischt,text,-
+2026-11-10-16-16,5,https://web.de/magazine/reise/sehenswuerdigkeiten-2027-besuchen-42920918,gesetzt,frei,-,-,-,-
+2026-11-10-20-14,1,https://web.de/magazine/liebe-partnerschaft/sex-pflichtgefuehl-warnsignal-42901660,gesetzt,frei,-,-,-,-
+2026-11-10-20-14,2,https://web.de/magazine/gesundheit/mangelernaehrung-kliniken-angereicherte-vollkost-bewirken-42931100,gesetzt,frei,-,-,-,-
+2026-11-10-20-14,3,https://web.de/magazine/wissen/geschichte/chemiker-welt-staerker-veraendert-41409398,gesetzt,zwingend,Felix Hoffmann,m,text,-
+2026-11-10-20-14,4,https://web.de/magazine/panorama/verbrechen-vermisste/lisa-staatsanwaltschaft-details-42932402,aktuell,zwingend,Lisa,w,text,jung
+2026-11-10-20-14,5,https://web.de/magazine/sport/fussball/champions-league/live-ticker-paris-sg-fc-bayern-40776556,aktuell,naheliegend,Bayern (Frauen),w,text,-
+2026-11-11-06-20,1,https://web.de/magazine/politik/us-politik/amtsenthebung-hegseths-us-repraesentantenhaus-gestoppt-42932680,aktuell,zwingend,Hegseth,m,bild,-
+2026-11-11-06-20,2,https://web.de/magazine/politik/politische-talkshows/habeck-maischberger-trump-regierung-ukraine-42933056,aktuell,zwingend,"Habeck, Trump",m,bild,-
+2026-11-11-06-20,3,https://web.de/magazine/politik/videos/us-politik/brief-trump-biden-veroeffentlicht-ueberrascht-42932774,aktuell,zwingend,"Trump, Biden",m,bild,alt
+2026-11-11-06-20,4,https://web.de/magazine/unterhaltung/stars/andre-agassi-feiert-ehefrau-steffi-graf-42933182,gesetzt,zwingend,"Andre Agassi, Steffi Graf",gemischt,text,-
+2026-11-11-06-20,5,https://web.de/magazine/ratgeber/kind-familie/verbindest-grosseltern-42930256,gesetzt,frei,"Oma, Opa",gemischt,text,alt
+2026-11-11-09-13,1,https://web.de/magazine/politik/diplomatischer-eklat-deutschland-myanmar-42932960,aktuell,naheliegend,Myanmar,-,-,-
+2026-11-11-09-13,2,https://web.de/magazine/panorama/verbrechen-vermisste/verdaechtiger-lisa-tot-42933696,aktuell,zwingend,"Verdächtiger, Lisa",gemischt,text,jung
+2026-11-11-09-13,3,https://web.de/magazine/wissen/geschichte/martin-teilt-mantel-geschah-vergessen-35237748,gesetzt,zwingend,Martin,m,text,-
+2026-11-11-09-13,4,https://web.de/magazine/ratgeber/essen-trinken/verbreiteter-irrtum-laesst-bananen-schneller-braun-42869178,gesetzt,frei,-,-,-,-
+2026-11-11-09-13,5,https://web.de/magazine/unterhaltung/stars/thomas-mueller-sorgt-instagram-post-liebes-spekulationen-42933244,gesetzt,zwingend,Thomas Müller,m,bild,-
+2026-11-11-12-18,1,https://web.de/magazine/politik/inland/sexualisiertes-fehlverhalten-pistorius-stellt-studie-42933930,aktuell,naheliegend,Bundeswehr,-,-,-
+2026-11-11-12-18,2,https://web.de/magazine/panorama/verbrechen-vermisste/verdaechtiger-lisa-tot-42933696,aktuell,zwingend,"Verdächtiger, Lisa",gemischt,text,jung
+2026-11-11-12-18,3,https://web.de/magazine/gesundheit/warnsignale-bauchspeicheldruesenkrebs-kennen-42933702,gesetzt,frei,-,-,-,-
+2026-11-11-12-18,4,https://web.de/magazine/sport/wintersport/biathlon/biathlon-regel-sorgt-aerger-schwede-warnt-verhaeltnissen-42933900,aktuell,zwingend,Schwede,m,text,-
+2026-11-11-12-18,5,https://web.de/magazine/sport/fussball/deutscher-superstar-dunkle-vergangenheit-tor-42933934,gesetzt,zwingend,erster deutscher Superstar,m,text,-
+2026-11-11-16-15,1,https://web.de/magazine/politik/russland-krieg-ukraine/us-verhandler-aendern-kurs-europaeer-tisch-42932950,aktuell,naheliegend,US-Verhandler,-,-,-
+2026-11-11-16-15,2,https://web.de/magazine/politik/inland/cdu-politiker-henrichmann-unterschaetzen-masslos-treiben-chinesen-42934560,aktuell,zwingend,Henrichmann,m,bild,-
+2026-11-11-16-15,3,https://web.de/magazine/wissen/psychologie/forschende-entdecken-geheimnis-guter-gespraeche-42934184,gesetzt,frei,Forschende,-,-,-
+2026-11-11-16-15,4,https://web.de/magazine/wissen/klima/el-nino-stark-heisst-winter-42933956,gesetzt,frei,-,-,-,-
+2026-11-11-16-15,5,https://web.de/magazine/panorama/verbrechen-vermisste/entfuehrte-teenagerin-sendet-hilferuf-videospiel-gerettet-42934434,aktuell,zwingend,Entführte Teenagerin,w,text,jung
+2026-11-11-20-13,1,https://web.de/magazine/politik/nahostkonflikt/eisenkot-israels-regierung-sucht-42931944,aktuell,zwingend,Eisenkot,m,bekannt,-
+2026-11-11-20-13,2,https://web.de/magazine/politik/russischer-botschafter-ueberraschend-usa-gestorben-42936322,aktuell,zwingend,Russischer Botschafter,m,text,-
+2026-11-11-20-13,3,https://web.de/magazine/wissen/psychologie/dauerlaecheln-job-wuetend-gluecklich-psychologe-erklaert-42935200,gesetzt,frei,-,-,-,-
+2026-11-11-20-13,4,https://web.de/magazine/sport/fussball/international/golden-boy-superstars-stuerzten-42933830,gesetzt,naheliegend,"""Golden Boys""",m,text,jung
+2026-11-11-20-13,5,https://web.de/magazine/panorama/verbrechen-vermisste/polizei-veroeffentlicht-fotos-moeglichen-tatfahrzeugs-lisa-42933696,aktuell,zwingend,Lisa,w,text,jung
+2026-11-12-06-17,1,https://web.de/magazine/politik/inland/koalition-raeumt-grosse-streitpunkte-merz-wichtiges-ziel-wackelt-42936652,aktuell,naheliegend,"Koalition, Merz",m,bekannt,-
+2026-11-12-06-17,2,https://web.de/magazine/politik/us-politik/demokrat-sorgt-sensation-republikaner-hochburg-42937278,aktuell,zwingend,Demokrat,m,text,-
+2026-11-12-06-17,3,https://web.de/magazine/politik/nahostkonflikt/iran-droht-us-angriffen-gegenschlaegen-europa-42936824,aktuell,naheliegend,"Iran, USA",-,-,-
+2026-11-12-06-17,4,https://web.de/magazine/unterhaltung/stars/toedlichem-unfall-schwester-uebernimmt-filmrolle-kaylee-hottle-42936588,aktuell,zwingend,"Kaylee Hottle, Schwester",w,text,jung
+2026-11-12-06-17,5,https://web.de/magazine/unterhaltung/tv-shows/koch-azubi-legt-coach-alexander-herrmann-raecht-42936734,gesetzt,zwingend,"Koch-Azubi, Alexander Herrmann",m,text,-
+2026-11-12-09-13,1,https://web.de/magazine/wirtschaft/nvidia-bereitet-offenbar-rauswurf-firmenchef-huang-aktie-stuerzt-42936856,aktuell,zwingend,Nvidia-Chef,m,bekannt,alt
+2026-11-12-09-13,2,https://web.de/magazine/politik/us-politik/trumps-abgesandte-heikler-botschaft-putin-42937256,aktuell,zwingend,"Kushner, Witkoff, Putin",m,bekannt,-
+2026-11-12-09-13,3,https://web.de/magazine/politik/russland-krieg-ukraine/faktencheck-ukrainischer-junge-beerdigungen-42935422,aktuell,zwingend,Ukrainischer Junge,m,text,jung
+2026-11-12-09-13,4,https://web.de/magazine/unterhaltung/stars/kaulitz-hills-lebensgefaehrliche-leben-bill-kaulitz-42935842,gesetzt,zwingend,Bill Kaulitz,m,bekannt,-
+2026-11-12-09-13,5,https://web.de/magazine/wissen/natur-umwelt/mensch-spuren-hinterlassen-42933200,gesetzt,frei,-,-,-,-
+2026-11-12-12-16,1,https://web.de/magazine/politik/inland/verstehe-ueberhaupt-42938164,aktuell,naheliegend,Union,-,-,-
+2026-11-12-12-16,2,https://web.de/magazine/wirtschaft/zweite-affaere-aufgeflogen-nvidia-chef-luft-duenn-42936856,aktuell,zwingend,Nvidia-Chef,m,bekannt,alt
+2026-11-12-12-16,3,https://web.de/magazine/sport/fussball/nationalmannschaft/weltmeister-nationalmannschaft-abgeschlossen-42937658,aktuell,zwingend,Weltmeister,m,text,-
+2026-11-12-12-16,4,https://web.de/magazine/wissen/wissenschaft-technik/forscher-weltuntergang-voraus-freitag-13-42937738,gesetzt,frei,Forscher,m,text,-
+2026-11-12-12-16,5,https://web.de/magazine/ratgeber/haus-garten/silberfischchen-wohnung-anzeichen-bestimmtes-problem-42835406,gesetzt,frei,-,-,-,-
+2026-11-12-16-15,1,https://web.de/magazine/politik/inland/superreichen-ans-leder-otte-42937578,aktuell,zwingend,Otte,w,text,-
+2026-11-12-16-15,2,https://web.de/magazine/wirtschaft/jensen-huang-nvidia-chef-bekanntwerden-affaeren-persoenliche-konsequenzen-42939486,aktuell,zwingend,Jensen Huang,m,bild,alt
+2026-11-12-16-15,3,https://web.de/magazine/politik/russland-krieg-ukraine/operation-vivaldi-ukraine-groesste-gegenstoss-langem-gelang-42938786,aktuell,naheliegend,Ukraine,-,-,-
+2026-11-12-16-15,4,https://web.de/magazine/sport/tennis/serena-williams-zeigt-gnadenlos-maennliche-selbstueberschaetzung-42937352,gesetzt,zwingend,"Serena Williams, Youtuber",gemischt,text,-
+2026-11-12-16-15,5,https://web.de/magazine/unterhaltung/stars/rueckschlag-krebskranke-diekmeier-tochter-42939622,aktuell,zwingend,Diekmeier-Tochter,w,text,jung
+2026-11-12-20-13,1,https://web.de/magazine/gesundheit/arzt-gaslighting-taeglich-verzweiflung-beruehrung-42667356,gesetzt,frei,Arzt,m,text,-
+2026-11-12-20-13,2,https://web.de/magazine/politik/russland-krieg-ukraine/witkoff-spricht-putin-treffen-fortschritten-42940642,aktuell,zwingend,"Witkoff, Putin",m,bekannt,-
+2026-11-12-20-13,3,https://web.de/magazine/politik/afghanistan/afghanische-frauen-arzt-42939224,aktuell,naheliegend,Afghanische Frauen,w,text,-
+2026-11-12-20-13,4,https://web.de/magazine/sport/fussball/premier-league/manchester-united-krise-schlimmer-gehts-42938694,aktuell,naheliegend,-,-,-,-
+2026-11-12-20-13,5,https://web.de/magazine/unterhaltung/stars/patrick-stewarts-witwe-meldet-erstmals-tod-42940586,aktuell,zwingend,Patrick Stewarts Witwe,w,text,-
+2026-11-13-06-14,1,https://web.de/magazine/politik/russland-krieg-ukraine/usa-putin-europaeer-verhandlungstisch-42937256,aktuell,zwingend,Putin,m,bild,alt
+2026-11-13-06-14,2,https://web.de/magazine/politik/politische-talkshows/laschet-raeumt-illner-ukraine-broeckelt-ueberall-42941194,aktuell,zwingend,Laschet,m,bekannt,-
+2026-11-13-06-14,3,https://web.de/magazine/digital/massive-stoerung-microsoft-outlook-zehntausende-nutzer-betroffen-42941334,aktuell,naheliegend,-,-,-,-
+2026-11-13-06-14,4,https://web.de/magazine/gesundheit/ploetzliches-zucken-einschlafen-forschende-phaenomen-bewerten-42938424,gesetzt,frei,Forschende,-,-,-
+2026-11-13-06-14,5,https://web.de/magazine/unterhaltung/stars/neustart-rumaenien-tanja-szewczenko-zurueck-deutschland-42939964,gesetzt,zwingend,Szewczenko,w,bild,-
+2026-11-13-09-13,1,https://web.de/magazine/politik/inland/blickt-deutschlands-parteijugend-ernuechtert-cop31-42934388,aktuell,naheliegend,Parteijugend,-,-,jung
+2026-11-13-09-13,2,https://web.de/magazine/digital/outlook-teams-betroffen-massive-stoerung-microsoft-42941334,aktuell,naheliegend,-,-,-,-
+2026-11-13-09-13,3,https://web.de/magazine/sport/fussball/nations-league/harry-kanes-perfekte-nacht-42941474,gesetzt,zwingend,Harry Kane,m,bild,-
+2026-11-13-09-13,4,https://web.de/magazine/wissen/klima/hochvogel-bricht-auseinander-geologen-warnen-42939700,aktuell,naheliegend,Geologen,-,-,-
+2026-11-13-09-13,5,https://web.de/magazine/unterhaltung/stars/barbara-schoeneberger-fuehrerschein-abgeben-42941714,gesetzt,zwingend,Barbara Schöneberger,w,bild,-
+2026-11-13-12-17,1,https://web.de/magazine/digital/outlook-ausfall-betrueger-plan-rufen-nutzer-wissen-42942324,aktuell,frei,"Nutzer, Kriminaldirektor",m,text,-
+2026-11-13-12-17,2,https://web.de/magazine/digital/stoerung-microsoft-outlook-teams-aktuelle-status-42941334,aktuell,naheliegend,-,-,-,-
+2026-11-13-12-17,3,https://web.de/magazine/wirtschaft/colette-kress-nvidia-fuehren-42941802,aktuell,zwingend,"Colette Kress, Huang",w,text,-
+2026-11-13-12-17,4,https://web.de/magazine/ratgeber/essen-trinken/fehler-ernaehrung-42936026,gesetzt,frei,-,-,-,-
+2026-11-13-12-17,5,https://web.de/magazine/sport/eishockey/eishockey-streit-russland-droht-wm-gastgeber-deutschland-42941590,aktuell,naheliegend,"Putin, Russland",m,bekannt,-
+2026-11-13-16-31,1,https://web.de/magazine/wirtschaft/nvidia-rockstar-erledigt-42942864,aktuell,zwingend,Huang,m,bild,alt
+2026-11-13-16-31,2,https://web.de/magazine/sport/fussball/nationalmannschaft/unterschied-klopp-nagelsmann-42842988,gesetzt,zwingend,"Klopp, Nagelsmann",m,bekannt,-
+2026-11-13-16-31,3,https://web.de/magazine/regio/berlin/remmo-besucht-veranstaltung-eu-parlament-linke-aufklaerung-42942996,aktuell,zwingend,Remmo,m,bekannt,-
+2026-11-13-16-31,4,https://web.de/magazine/sport/fussball/international/tod-jesus-de-miguel-torwart-verlaesst-haus-42943820,aktuell,zwingend,"Jesús de Miguel, Torwart",m,text,-
+2026-11-13-16-31,5,https://web.de/magazine/panorama/aus-aller-welt/deutschland/zehnjaehrige-panne-hunderte-schueler-falsche-zeugnisse-42942818,aktuell,frei,Schüler,-,-,jung
+2026-11-13-20-13,1,https://web.de/magazine/politik/russland-krieg-ukraine/eu-bestimmt-fuenf-laender-gespraeche-russland-42944306,aktuell,naheliegend,EU,-,-,-
+2026-11-13-20-13,2,https://web.de/magazine/sport/fussball/nations-league/serbien-deutschland-live-wirtz-baut-deutsche-fuehrung-mini-kulisse-41038272,aktuell,zwingend,Wirtz,m,bekannt,-
+2026-11-13-20-13,3,https://web.de/magazine/wissen/psychologie/riesiges-defizit-maennern-42902222,gesetzt,frei,Männer,m,text,-
+2026-11-13-20-13,4,https://web.de/magazine/digital/microsoft-nennt-grund-weltweiten-ausfall-42941334,aktuell,naheliegend,-,-,-,-
+2026-11-13-20-13,5,https://web.de/magazine/unterhaltung/stars/avril-lavigne-ueberrascht-baby-news-42944192,gesetzt,zwingend,Avril Lavigne,w,bild,-
+2026-11-14-06-17,1,https://web.de/magazine/panorama/aus-aller-welt/technik-panne-sorgt-tausende-flugausfaelle-usa-42945100,aktuell,naheliegend,-,-,-,-
+2026-11-14-06-17,2,https://web.de/magazine/politik/us-politik/weisses-haus-kuendigt-dreiertreffen-trumps-xi-putin-42944798,aktuell,zwingend,"Trump, Xi, Putin",m,bekannt,alt
+2026-11-14-06-17,3,https://web.de/magazine/sport/fussball/nations-league/dfb-team-souveraen-bekommt-klopp-finale-42941250,aktuell,zwingend,Klopp,m,bekannt,-
+2026-11-14-06-17,4,https://web.de/magazine/panorama/tanker-kracht-kreuzfahrtschiff-mississippi-new-orleans-toten-42944744,aktuell,naheliegend,-,-,-,-
+2026-11-14-06-17,5,https://web.de/magazine/sport/fussball/international/tod-de-miguel-strafe-torhueter-owono-fest-42944590,aktuell,zwingend,"Owono, de Miguel",m,text,-
+2026-11-14-09-13,1,https://web.de/magazine/panorama/aus-aller-welt/technik-panne-sorgt-tausende-flugausfaelle-usa-42945100,aktuell,naheliegend,-,-,-,-
+2026-11-14-09-13,2,https://web.de/magazine/sport/fussball/nations-league/stueck-naeher-dran-klopp-fussball-42945206,aktuell,zwingend,Klopp,m,bekannt,-
+2026-11-14-09-13,3,https://web.de/magazine/politik/us-politik/weisses-haus-kuendigt-dreiertreffen-trumps-xi-putin-42944798,aktuell,zwingend,"Trump, Xi, Putin",m,bekannt,alt
+2026-11-14-09-13,4,https://web.de/magazine/panorama/tanker-kracht-kreuzfahrtschiff-mississippi-new-orleans-toten-42944744,aktuell,naheliegend,-,-,-,-
+2026-11-14-09-13,5,https://web.de/magazine/sport/fussball/international/tod-de-miguel-strafe-torhueter-owono-fest-42944590,aktuell,zwingend,"Owono, de Miguel",m,text,-
+2026-11-14-12-16,1,https://web.de/magazine/politik/russland-krieg-ukraine/selenskyj-usa-thematisieren-nato-beitritt-ukraine-verzicht-donbass-42945750,aktuell,zwingend,Selenskyj,m,bild,-
+2026-11-14-12-16,2,https://web.de/magazine/gesundheit/vorhofflimmern-kaffee-tag-gut-fuers-herz-grosse-studie-liefert-hinweise-42944078,gesetzt,frei,-,-,-,-
+2026-11-14-12-16,3,https://web.de/magazine/sport/fussball/em/deutsche-nationalmannschaft-auslosung-em-quali-besten-topf-42945012,aktuell,naheliegend,Nationalmannschaft,m,text,-
+2026-11-14-12-16,4,https://web.de/magazine/sport/formel-1/fia-verbannt-reporter-betroffene-zeitung-kuendigt-formel-1-boykott-42945408,aktuell,naheliegend,"FIA, Reporter",m,text,-
+2026-11-14-12-16,5,https://web.de/magazine/unterhaltung/stars/nfl-profi-sam-hartman-us-bachelor-42945674,gesetzt,zwingend,NFL-Profi,m,text,-
+2026-11-14-16-13,1,https://web.de/magazine/politik/inland/bricht-berliner-linke-wahlkampfversprechen-42945560,aktuell,naheliegend,Berliner Linke,-,-,-
+2026-11-14-16-13,2,https://web.de/magazine/unterhaltung/stars/hubert-aiwangers-familie-abschied-42946034,aktuell,zwingend,Aiwangers Familie,-,-,-
+2026-11-14-16-13,3,https://web.de/magazine/digital/experten-betrachten-abhaengigkeit-microsoft-risiko-42945592,aktuell,naheliegend,Experten,-,-,-
+2026-11-14-16-13,4,https://web.de/magazine/unterhaltung/stars/diekmeier-tochter-aeussert-rueckschlag-leben-krebs-42946290,gesetzt,zwingend,Diekmeier-Tochter,w,text,jung
+2026-11-14-16-13,5,https://web.de/magazine/panorama/verbrechen-vermisste/dueren-mann-attackiert-frau-wohnung-fahndet-polizei-oeffentlich-42945774,aktuell,zwingend,"Mann, Frau",gemischt,text,-
+2026-11-14-20-12,1,https://web.de/magazine/politik/inland/hubertus-heil-kandidieren-gefaehrlich-42946574,aktuell,zwingend,Hubertus Heil,m,bild,-
+2026-11-14-20-12,2,https://web.de/magazine/gesundheit/familien-adhs-teenagern-umgehen-42933764,gesetzt,frei,"Betroffene, Teenager",w,text,-
+2026-11-14-20-12,3,https://web.de/magazine/politik/wald-vergraben-hallen-versteckt-orban-minister-hortete-17-millionen-euro-42946440,aktuell,zwingend,Orban-Minister,m,text,-
+2026-11-14-20-12,4,https://web.de/magazine/reise/fuenf-checks-mini-kameras-urlaubsunterkuenften-42937312,gesetzt,frei,-,-,-,-
+2026-11-14-20-12,5,https://web.de/magazine/ratgeber/essen-trinken/aergernis-gastronomen-menues-landen-tonne-42932868,gesetzt,frei,Gastronomen,-,-,-
+2026-11-15-06-13,1,https://web.de/magazine/gesundheit/lebensmittel-dr-anne-fleck-hause-42935600,gesetzt,zwingend,Anne Fleck,w,bild,-
+2026-11-15-06-13,2,https://web.de/magazine/politik/inland/hubertus-heil-kandidieren-gefaehrlich-42946574,aktuell,zwingend,Hubertus Heil,m,bild,-
+2026-11-15-06-13,3,https://web.de/magazine/sport/fussball/nations-league/portugal-hilfe-klopp-abstieg-moeglich-42946732,aktuell,zwingend,Klopp,m,bekannt,-
+2026-11-15-06-13,4,https://web.de/magazine/gesundheit/videos/selbstzahler-angebote-gruene-warnen-paywall-medizin-42946844,aktuell,naheliegend,Grüne,-,-,-
+2026-11-15-06-13,5,https://web.de/magazine/politik/videos/britischer-premier-bittere-brexit-bilanz-42946788,aktuell,zwingend,Britischer Premier,m,text,-
+2026-11-15-09-13,1,https://web.de/magazine/gesundheit/lebensmittel-dr-anne-fleck-hause-42935600,gesetzt,zwingend,Anne Fleck,w,bild,-
+2026-11-15-09-13,2,https://web.de/magazine/gesundheit/videos/selbstzahler-angebote-gruene-warnen-paywall-medizin-42946844,aktuell,naheliegend,Grüne,-,-,-
+2026-11-15-09-13,3,https://web.de/magazine/sport/fussball/bundesliga/christian-streich-erteilt-trainer-comeback-deutliche-absage-42947356,gesetzt,zwingend,Christian Streich,m,bild,alt
+2026-11-15-09-13,4,https://web.de/magazine/sport/tennis/tennisstar-sabalenka-beleidigt-gegnerin-entschuldigt-42947256,aktuell,zwingend,"Sabalenka, ukrainische Gegnerin",w,text,-
+2026-11-15-09-13,5,https://web.de/magazine/panorama/einbrecher-rammen-juweliergeschaeft-auto-grossfahndung-laeuft-42947286,aktuell,naheliegend,Einbrecher,-,-,-
+2026-11-15-12-13,1,https://web.de/magazine/politik/inland/weitgehend-geheimen-labors-entwickelt-deutschland-hyperschallwaffe-42947048,gesetzt,naheliegend,-,-,-,-
+2026-11-15-12-13,2,https://web.de/magazine/gesundheit/lebensmittel-dr-anne-fleck-hause-42935600,gesetzt,zwingend,Anne Fleck,w,bild,-
+2026-11-15-12-13,3,https://web.de/magazine/sport/fussball/nationalmannschaft/klopp-kaiser-franz-klinsi-42947406,gesetzt,zwingend,"Klopp, Beckenbauer, Klinsmann",m,bekannt,-
+2026-11-15-12-13,4,https://web.de/magazine/unterhaltung/stars/mario-basler-rettet-bewusstlosem-autofahrer-autobahn-leben-42947654,aktuell,zwingend,"Mario Basler, Autofahrer",m,text,-
+2026-11-15-12-13,5,https://web.de/magazine/panorama/verbrechen-vermisste/einbrecher-rammen-goldgeschaeft-auto-grossfahndung-laeuft-42947286,aktuell,naheliegend,Einbrecher,-,-,-
+2026-11-15-16-13,1,https://web.de/magazine/wirtschaft/vw-chef-blume-konzern-steckt-krise-grosse-ziele-42948040,gesetzt,zwingend,Blume,m,bild,-
+2026-11-15-16-13,2,https://web.de/magazine/politik/inland/contra-elif-eralp-richtige-buergermeisterin-berlin-42943028,gesetzt,zwingend,Elif Eralp,w,bild,-
+2026-11-15-16-13,3,https://web.de/magazine/politik/angela-merkel/biden-enthuellt-memoiren-merkel-trump-dachte-42947828,aktuell,zwingend,"Biden, Merkel, Trump",gemischt,bekannt,-
+2026-11-15-16-13,4,https://web.de/magazine/unterhaltung/stars/mario-basler-rettet-bewusstlosem-autofahrer-autobahn-leben-42947654,aktuell,zwingend,"Mario Basler, Autofahrer",m,text,-
+2026-11-15-16-13,5,https://web.de/magazine/unterhaltung/filme-serien-kino/tatort/lohnt-tatort-narrentanz-42937458,gesetzt,naheliegend,-,-,-,-
+2026-11-15-20-13,1,https://web.de/magazine/wissen/psychologie/good-news-bibliotheken-begegnung-ermoeglichen-42936218,gesetzt,frei,-,-,-,-
+2026-11-15-20-13,2,https://web.de/magazine/politik/gigantische-schau-putins-wichtigen-kriegsunterstuetzer-42948318,aktuell,zwingend,"Patriarch Kirill, Putin",m,text,alt
+2026-11-15-20-13,3,https://web.de/magazine/politik/estland-schliesst-versuchtem-anschlag-grenzen-russland-42948378,aktuell,naheliegend,Estland,-,-,-
+2026-11-15-20-13,4,https://web.de/magazine/wissen/psychologie/bestatter-schwarzem-humor-zeigen-42941046,gesetzt,zwingend,Bestatter,m,text,-
+2026-11-15-20-13,5,https://web.de/magazine/panorama/unfaelle-ungluecke/achtjaehriges-maedchen-bus-ueberfahren-polizei-ermittelt-fahrer-42946506,aktuell,zwingend,"Achtjähriges Mädchen, Fahrer",gemischt,text,jung
+2026-11-16-06-14,1,https://web.de/magazine/politik/nahostkonflikt/usa-verstaerken-militaerpraesenz-nahen-osten-42948824,aktuell,naheliegend,USA,-,-,-
+2026-11-16-06-14,2,https://web.de/magazine/wirtschaft/bericht-krisenraum-rueckkehr-huang-nvidia-spitze-42948728,aktuell,zwingend,Huang,m,bild,alt
+2026-11-16-06-14,3,https://web.de/magazine/sport/fussball/nationalmannschaft/klopp-denkt-latten-zaun-42949018,aktuell,zwingend,Klopp,m,bild,-
+2026-11-16-06-14,4,https://web.de/magazine/politik/politische-talkshows/kretschmann-caren-miosga-versprechen-42949048,aktuell,zwingend,"Kretschmann, Merz",m,text,alt
+2026-11-16-06-14,5,https://web.de/magazine/unterhaltung/tv-shows/stiehlt-show-carolin-kebekus-tobt-42942860,gesetzt,zwingend,Kebekus,w,bild,-
+2026-11-16-09-16,1,https://web.de/magazine/politik/nahostkonflikt/usa-verstaerken-militaerpraesenz-nahen-osten-42948824,aktuell,naheliegend,USA,-,-,-
+2026-11-16-09-16,2,https://web.de/magazine/politik/inland/heil-parteivorsitz-antreten-42947088,aktuell,zwingend,Heil,m,bild,-
+2026-11-16-09-16,3,https://web.de/magazine/ratgeber/finanzen-verbraucher/sparen-problem-42949174,gesetzt,frei,-,-,-,-
+2026-11-16-09-16,4,https://web.de/magazine/sport/fussball/bundesliga/fc-bayern/bayern-star-davies-offenbart-umkleide-ausgetickt-42949436,aktuell,zwingend,Davies,m,bild,jung
+2026-11-16-09-16,5,https://web.de/magazine/politik/inland/aiwangers-lebensgefaehrtin-laedt-beisetzung-42949254,aktuell,zwingend,"Tanja Schweiger, Aiwanger",gemischt,text,-
+2026-11-16-12-18,1,https://web.de/magazine/politik/inland/fuehrt-spd-januar-namen-fallen-partei-42947088,aktuell,naheliegend,SPD,-,-,-
+2026-11-16-12-18,2,https://web.de/magazine/politik/grossbritannien-brexit/andy-burnham-erklaert-johnsons-brexit-gescheitert-42949714,aktuell,zwingend,"Andy Burnham, Johnson",m,bild,-
+2026-11-16-12-18,3,https://web.de/magazine/panorama/wetter/deutschland-wetter-spagat-42947720,gesetzt,frei,-,-,-,-
+2026-11-16-12-18,4,https://web.de/magazine/unterhaltung/filme-serien-kino/tatort/muenster-tatort-42949814,gesetzt,naheliegend,-,-,-,-
+2026-11-16-12-18,5,https://web.de/magazine/unterhaltung/stars/aurora-ramazzottis-bulimie-gestaendnis-trifft-michelle-hunziker-42950016,gesetzt,zwingend,"Hunziker, Aurora",w,text,-
+2026-11-16-16-17,1,https://web.de/magazine/unterhaltung/filme-serien-kino/james-bond/nachfolger-daniel-craig-james-bond-fest-42951466,aktuell,zwingend,"Daniel Craig, Nachfolger",m,text,-
+2026-11-16-16-17,2,https://web.de/magazine/politik/inland/fuenf-eu-staaten-planen-gemeinsames-abschiebezentrum-ruanda-42950290,aktuell,naheliegend,EU-Staaten,-,-,-
+2026-11-16-16-17,3,https://web.de/magazine/sport/fussball/international/uefa-stellt-ueberraschungskandidaten-infantino-gegner-42950778,aktuell,zwingend,"Überraschungskandidat, Infantino",m,text,-
+2026-11-16-16-17,4,https://web.de/magazine/politik/russland-krieg-ukraine/grenzschliessungen-moskau-schickt-warnung-estland-42950444,aktuell,naheliegend,"Moskau, Estland",-,-,-
+2026-11-16-16-17,5,https://web.de/magazine/panorama/unfaelle-ungluecke/havarie-new-orleans-tanker-crew-schlimmeres-verhinderte-42949010,aktuell,naheliegend,Tanker-Crew,-,-,-
+2026-11-16-20-13,1,https://web.de/magazine/politik/inland/killerroboter-kontrolle-42949918,gesetzt,frei,-,-,-,-
+2026-11-16-20-13,2,https://web.de/magazine/sport/fussball/nations-league/deutschland-niederlande-dfb-team-klopps-endspiel-gefordert-41038272,aktuell,naheliegend,Deutschland,-,-,-
+2026-11-16-20-13,3,https://web.de/magazine/unterhaltung/filme-serien-kino/robert-pattinson-007-kult-vampir-biss-james-bond-42245592,aktuell,zwingend,Robert Pattinson,m,bild,-
+2026-11-16-20-13,4,https://web.de/magazine/wissen/geschichte/kollektiver-suizid-1945-archaeologen-bergen-opfer-nacht-wildenhagen-42949104,gesetzt,naheliegend,Opfer,-,-,-
+2026-11-16-20-13,5,https://web.de/magazine/wissen/tiere/zerlegt-zaeune-kaut-verkehrshuetchen-greift-behoerde-42949058,gesetzt,naheliegend,Seal,-,-,-
+2026-11-17-06-15,1,https://web.de/magazine/sport/fussball/nations-league/juergen-klopp-mission-erfuellt-42952804,aktuell,zwingend,Jürgen Klopp,m,bild,-
+2026-11-17-06-15,2,https://web.de/magazine/sport/fussball/nations-league/baustelle-bleibt-klopp-42952336,aktuell,zwingend,Klopp,m,bekannt,-
+2026-11-17-06-15,3,https://web.de/magazine/politik/videos/us-politik/usa-warnen-reisende-europa-42952578,aktuell,frei,Reisende,-,-,-
+2026-11-17-06-15,4,https://web.de/magazine/panorama/unfaelle-ungluecke/sailauf-aschaffenburg-autofahrer-flieht-polizei-maedchen-tot-42952514,aktuell,zwingend,"Autofahrer, 13-Jährige",gemischt,text,jung
+2026-11-17-06-15,5,https://web.de/magazine/unterhaltung/tv-shows/bauer-sucht-frau/kehrtwende-bauer-sucht-42951286,gesetzt,zwingend,"Bauer, Hofdamen",gemischt,text,-
+2026-11-17-09-13,1,https://web.de/magazine/politik/inland/koalitionsausschuss-regierung-glaubwuerdigkeitstest-42950572,aktuell,zwingend,Merz,m,bekannt,alt
+2026-11-17-09-13,2,https://web.de/magazine/sport/fussball/nations-league/gewaltsame-erniedrigung-deutschland-zerstoert-niederlande-42952390,aktuell,naheliegend,Niederlande,-,-,-
+2026-11-17-09-13,3,https://web.de/magazine/wissen/geschichte/zyklopenkind-nazca-friedhof-entdeckt-42950462,gesetzt,naheliegend,"""Zyklopenkind""",-,-,jung
+2026-11-17-09-13,4,https://web.de/magazine/panorama/unfaelle-ungluecke/kannten-kind-einsatzkraefte-tod-13-jaehrigen-betroffen-42953294,aktuell,zwingend,13-Jährige,w,text,jung
+2026-11-17-09-13,5,https://web.de/magazine/unterhaltung/tv-shows/wetten-gast-feststehen-42952198,gesetzt,zwingend,Wetten-dass-Gast,unklar,-,-
+2026-11-17-12-16,1,https://web.de/magazine/politik/russland-krieg-ukraine/krim-bruecke-ukrainischem-angriff-teilweise-eingestuerzt-42953700,aktuell,naheliegend,-,-,-,-
+2026-11-17-12-16,2,https://web.de/magazine/wirtschaft/industrie-aechzt-stromnetzausbau-verzoegert-jahre-42953834,aktuell,frei,Industrie,-,-,-
+2026-11-17-12-16,3,https://web.de/magazine/unterhaltung/filme-serien-kino/james-bond/absolute-fehlbesetzung-42953586,gesetzt,zwingend,Pattinson,m,bild,-
+2026-11-17-12-16,4,https://web.de/magazine/wissen/psychologie/gruppe-phaenomen-telefonangst-betroffen-42939100,gesetzt,frei,-,-,-,-
+2026-11-17-12-16,5,https://web.de/magazine/panorama/verbrechen-vermisste/carolin-schmidt-spurlos-verschwunden-polizei-schliesst-szenario-42779072,aktuell,zwingend,Carolin Schmidt,w,bild,jung
+2026-11-17-16-15,1,https://web.de/magazine/panorama/menschen-schicksale/hells-angels-aussteiger-kassra-zargaran-geistige-inzucht-42939412,gesetzt,zwingend,Hells-Angels-Aussteiger,m,text,-
+2026-11-17-16-15,2,https://web.de/magazine/politik/russland-krieg-ukraine/ukraine-zerstoert-krim-bruecke-russische-lebensader-halbinsel-42954966,aktuell,naheliegend,Putin,m,bekannt,-
+2026-11-17-16-15,3,https://web.de/magazine/sport/fussball/international/schlaegt-unantastbaren-42953382,gesetzt,zwingend,Diallo,m,bild,-
+2026-11-17-16-15,4,https://web.de/magazine/ratgeber/finanzen-verbraucher/zahlt-junge-menschen-handhaben-aeltere-42951632,gesetzt,frei,"Junge, Ältere",-,-,-
+2026-11-17-16-15,5,https://web.de/magazine/unterhaltung/videos/filme-serien-kino/james-bond/robert-pattinson-james-bond-veraendern-42955364,aktuell,zwingend,Robert Pattinson,m,bild,-
+2026-11-17-20-13,1,https://web.de/magazine/politik/nahostkonflikt/baut-washington-drohkulisse-bereitet-eskalation-42955358,aktuell,naheliegend,Washington,-,-,-
+2026-11-17-20-13,2,https://web.de/magazine/wissen/psychologie/bevoelkerungsgruppen-ungluecklichsten-42953070,gesetzt,frei,-,-,-,-
+2026-11-17-20-13,3,https://web.de/magazine/ratgeber/finanzen-verbraucher/lebensmittelrueckruf-tiktok-stark-uebertrieben-dargestellt-42951706,gesetzt,frei,-,-,-,-
+2026-11-17-20-13,4,https://web.de/magazine/sport/fussball/nationalmannschaft/kantersieg-holland-tritt-effenberg-euphoriebremse-42955956,aktuell,zwingend,"Klopp, Effenberg",m,bild,alt
+2026-11-17-20-13,5,https://web.de/magazine/unterhaltung/stars/meghans-vater-thomas-markle-philippinen-angeklagt-42956012,aktuell,zwingend,"Thomas Markle, Meghan",gemischt,text,alt
+2026-11-18-06-15,1,https://web.de/magazine/politik/inland/koalition-verhandelt-tief-nacht-42956400,aktuell,naheliegend,Koalition,-,-,-
+2026-11-18-06-15,2,https://web.de/magazine/politik/us-politik/wahlsieg-mehrfacher-hinsicht-historisch-42956596,aktuell,zwingend,Wahlsiegerin,w,bild,-
+2026-11-18-06-15,3,https://web.de/magazine/politik/politische-talkshows/lanz-debatte-spd-vorsitz-bringt-steinbrueck-palme-42956768,aktuell,zwingend,Steinbrück,m,bild,alt
+2026-11-18-06-15,4,https://web.de/magazine/sport/fussball/nations-league/ekstase-nachspielzeit-moeglichem-dfb-gegner-42956738,aktuell,zwingend,Haaland,m,bekannt,-
+2026-11-18-06-15,5,https://web.de/magazine/panorama/videos/verbrechen-vermisste/cyberangriff-trifft-200-wichtige-websites-finanzdaten-visier-42956556,aktuell,frei,-,-,-,-
+2026-11-18-09-14,1,https://web.de/magazine/politik/inland/regierung-einigt-spritpreisdeckel-stromsteuer-senkung-42957008,aktuell,naheliegend,Regierung,-,-,-
+2026-11-18-09-14,2,https://web.de/magazine/wirtschaft/besteuerung-grossem-vermoegen-schaedlich-notwendig-42942292,gesetzt,zwingend,Fratzscher,m,bild,-
+2026-11-18-09-14,3,https://web.de/magazine/wissen/klima/luftqualitaet-europa-schneiden-deutsche-staedte-vergleich-42953972,gesetzt,frei,-,-,-,-
+2026-11-18-09-14,4,https://web.de/magazine/sport/fussball/nations-league/ekstase-nachspielzeit-moeglichem-dfb-gegner-42956738,aktuell,zwingend,Haaland,m,bekannt,-
+2026-11-18-09-14,5,https://web.de/magazine/panorama/aus-aller-welt/isoliert-lebendes-volk-taucht-dorf-video-zeigt-begegnung-42956844,aktuell,naheliegend,Isoliert lebendes Volk,-,-,-
+2026-11-18-12-18,1,https://web.de/magazine/wissen/klima/studie-zeigt-schattenseiten-ki-fuers-klima-42954378,gesetzt,frei,-,-,-,-
+2026-11-18-12-18,2,https://web.de/magazine/politik/inland/joachim-sauer-angela-versucht-genau-leben-42957062,gesetzt,zwingend,"Joachim Sauer, Angela Merkel",gemischt,text,alt
+2026-11-18-12-18,3,https://web.de/magazine/unterhaltung/musik/bill-kaulitz-stellt-leipziger-beamten-stadt-42957778,aktuell,zwingend,Bill Kaulitz,m,bekannt,-
+2026-11-18-12-18,4,https://web.de/magazine/panorama/unfaelle-ungluecke/student-hoehle-feststeckt-42867660,gesetzt,zwingend,Student,m,text,jung
+2026-11-18-12-18,5,https://web.de/magazine/sport/wintersport/biathlon/biathlet-arttu-heikkinen-droht-jagdunfall-karriereende-42957872,aktuell,zwingend,Biathlet,m,text,-
+2026-11-18-16-15,1,https://web.de/magazine/politik/handschlag-putin-umarmung-xi-42958380,aktuell,zwingend,"Trump, Putin, Xi",m,bekannt,alt
+2026-11-18-16-15,2,https://web.de/magazine/politik/russland-krieg-ukraine/russland-plante-offenbar-anschlag-polnischer-grenze-42958878,aktuell,naheliegend,Russland,-,-,-
+2026-11-18-16-15,3,https://web.de/magazine/panorama/verbrechen-vermisste/aktenzeichen-xy-ungeloest-larisa-bender-42951008,aktuell,zwingend,Larisa Bender,w,text,-
+2026-11-18-16-15,4,https://web.de/magazine/sport/fussball/nationalmannschaft/grausamkeit-ueberbieten-42957988,aktuell,frei,-,-,-,-
+2026-11-18-16-15,5,https://web.de/magazine/unterhaltung/adel/william-kate-bekommen-abschied-besonderes-geschenk-37054342,aktuell,zwingend,"William, Kate",gemischt,text,-
+2026-11-18-20-15,1,https://web.de/magazine/politik/boersenskandal-tuerkei-erdogan-angst-liste-42958280,aktuell,zwingend,Erdogan,m,bild,alt
+2026-11-18-20-15,2,https://web.de/magazine/politik/inland/entlastungen-strom-sprit-bringt-konto-42959002,aktuell,frei,-,-,-,-
+2026-11-18-20-15,3,https://web.de/magazine/sport/fussball/nationalmannschaft/dfb-stars-durchs-raster-fielen-42954242,gesetzt,naheliegend,DFB-Stars,m,text,-
+2026-11-18-20-15,4,https://web.de/magazine/panorama/menschen-schicksale/kretschmann-internatszeit-pruegelorgien-uebergriffe-42959734,aktuell,zwingend,Kretschmann,m,bild,alt
+2026-11-18-20-15,5,https://web.de/magazine/unterhaltung/stars/perez-hilton-offenbar-krankenhaus-entlassen-42959890,gesetzt,zwingend,Perez Hilton,m,bild,-
+2026-11-19-06-13,1,https://web.de/magazine/politik/inland/missverstaendnis-begriff-freiheit-42957368,gesetzt,zwingend,Svenja Hahn,w,text,-
+2026-11-19-06-13,2,https://web.de/magazine/unterhaltung/gaming/nacht-gta-6-beste-videospiel-zeiten-42960434,gesetzt,frei,-,-,-,-
+2026-11-19-06-13,3,https://web.de/magazine/wirtschaft/ki-unternehmen-anthropic-gelingt-rekord-boersengang-42960052,aktuell,naheliegend,Anthropic,-,-,-
+2026-11-19-06-13,4,https://web.de/magazine/politik/politische-talkshows/franziska-brantner-inquisitorium-42960368,aktuell,zwingend,Franziska Brantner,w,text,-
+2026-11-19-06-13,5,https://web.de/magazine/politik/us-politik/musk-riesen-wahlkampfspenden-dumm-42960266,aktuell,zwingend,"Musk, Trump",m,bekannt,-
+2026-11-19-09-15,1,https://web.de/magazine/politik/erfolg-putin-start-42960822,aktuell,zwingend,"Trump, Xi, Putin",m,bekannt,alt
+2026-11-19-09-15,2,https://web.de/magazine/politik/us-politik/angriff-medien-amerikas-presse-kaempft-freiheit-42957512,aktuell,naheliegend,Presse,-,-,-
+2026-11-19-09-15,3,https://web.de/magazine/politik/russland-krieg-ukraine/russland-meldet-dritten-angriff-krim-bruecke-woche-42960042,aktuell,naheliegend,Russland,-,-,-
+2026-11-19-09-15,4,https://web.de/magazine/sport/fussball/premier-league/leicester-city-aufregung-erotikdarstellerin-konsequenzen-42960960,aktuell,naheliegend,"Leicester, Erotikdarstellerin",w,text,-
+2026-11-19-09-15,5,https://web.de/magazine/unterhaltung/stars/russell-crowe-meg-ryan-anfang-42960534,gesetzt,zwingend,"Meg Ryan, Russell Crowe",gemischt,text,-
+2026-11-19-12-15,1,https://web.de/magazine/politik/us-politik/xi-treffen-bahnbrechender-bedeutung-42960270,aktuell,zwingend,"Xi, Putin, Trump",m,bekannt,alt
+2026-11-19-12-15,2,https://web.de/magazine/panorama/true-crime/soehne-loesegeld-herbst-entfuehrungen-42960756,gesetzt,naheliegend,Söhne,m,text,-
+2026-11-19-12-15,3,https://web.de/magazine/wissen/tiere/tod-buckelwal-recherche-belastet-private-rettungsaktion-schwer-42961156,gesetzt,naheliegend,-,-,-,-
+2026-11-19-12-15,4,https://web.de/magazine/unterhaltung/tv-shows/zdf-streicht-jahresrueckblick-markus-lanz-42961126,aktuell,zwingend,Lanz,m,bild,-
+2026-11-19-12-15,5,https://web.de/magazine/reise/erkennst-silhouette-verkehr-gronau-regelt-40086492,gesetzt,frei,-,-,-,-
+2026-11-19-16-15,1,https://web.de/magazine/gesundheit/zucker-zucker-42957760,gesetzt,frei,-,-,-,-
+2026-11-19-16-15,2,https://web.de/magazine/politik/wahlen/landtagswahlen/sachsen-anhalt/afd-sachsen-anhalt-plant-vorgezogene-wahl-ministerpraesidenten-42963066,aktuell,naheliegend,AfD,-,-,-
+2026-11-19-16-15,3,https://web.de/magazine/ratgeber/finanzen-verbraucher/aendert-freitag-verbraucher-42959108,aktuell,frei,Verbraucher,-,-,-
+2026-11-19-16-15,4,https://web.de/magazine/unterhaltung/filme-serien-kino/james-bond/superstar-newcomerin-james-bonds-42961922,gesetzt,naheliegend,Kandidatinnen,w,text,-
+2026-11-19-16-15,5,https://web.de/magazine/sport/mehr-sport/elfjaehriges-tischtennis-wunderkind-stirbt-fuenf-wochen-krebsdiagnose-42962614,aktuell,zwingend,Wunderkind,unklar,-,jung
+2026-11-19-20-13,1,https://web.de/magazine/politik/russland-krieg-ukraine/koalition-willigen-europa-russland-42963700,aktuell,naheliegend,Europa,-,-,-
+2026-11-19-20-13,2,https://web.de/magazine/politik/hormus-krise-erschuettert-system-historische-wende-energiemarkt-42961842,aktuell,naheliegend,-,-,-,-
+2026-11-19-20-13,3,https://web.de/magazine/politik/inland/siegmund-frueher-gewaehlt-hilft-42964208,aktuell,zwingend,Siegmund,m,bild,-
+2026-11-19-20-13,4,https://web.de/magazine/unterhaltung/filme-serien-kino/james-bond/superstar-newcomerin-james-bonds-42961922,gesetzt,naheliegend,Kandidatinnen,w,text,-
+2026-11-19-20-13,5,https://web.de/magazine/sport/fussball/sieg-wien-bayern-frauen-winkt-ticket-fuers-viertelfinale-42964306,aktuell,naheliegend,Bayern-Frauen,w,text,-
+2026-11-20-06-14,1,https://web.de/magazine/politik/russland-krieg-ukraine/koalition-willigen-europa-russland-42963700,aktuell,naheliegend,Europa,-,-,-
+2026-11-20-06-14,2,https://web.de/magazine/politik/politische-talkshows/sigmar-gabriel-gut-42964792,aktuell,zwingend,Sigmar Gabriel,m,bild,alt
+2026-11-20-06-14,3,https://web.de/magazine/politik/hormus-krise-erschuettert-system-historische-wende-energiemarkt-42961842,aktuell,naheliegend,-,-,-,-
+2026-11-20-06-14,4,https://web.de/magazine/panorama/aus-aller-welt/nilpferd-fiona-tot-muetze-besucher-vertilgt-gestorben-42964434,aktuell,naheliegend,Nilpferd Fiona,-,-,-
+2026-11-20-06-14,5,https://web.de/magazine/unterhaltung/tv-shows/wwm/millionaer-jauch-telefoniert-wwm-zverev-frage-gemein-42963054,gesetzt,zwingend,"Jauch, Zverev",m,bekannt,-
+2026-11-20-09-14,1,https://web.de/magazine/wirtschaft/junge-menschen-ueberschuldet-lage-genz-steckt-42963188,gesetzt,frei,junge Menschen,-,-,jung
+2026-11-20-09-14,2,https://web.de/magazine/politik/politische-talkshows/markus-lanz-zdf-experte-wandelnde-honigtoepfe-trump-voll-hereingefallen-42964846,aktuell,zwingend,"ZDF-Experte, Trump",m,text,-
+2026-11-20-09-14,3,https://web.de/magazine/sport/fussball/international/thomas-mueller-zukunft-offen-42965132,gesetzt,zwingend,Thomas Müller,m,bild,-
+2026-11-20-09-14,4,https://web.de/magazine/panorama/aus-aller-welt/nilpferd-fiona-tot-muetze-besucher-vertilgt-gestorben-42964434,aktuell,naheliegend,Nilpferd Fiona,-,-,-
+2026-11-20-09-14,5,https://web.de/magazine/unterhaltung/stars/bill-kaulitz-verraet-groessten-hit-verdient-42965174,gesetzt,zwingend,Bill Kaulitz,m,bild,-
+2026-11-20-12-17,1,https://web.de/magazine/wissen/psychologie/platz-trauer-gesellschaft-42958762,gesetzt,frei,-,-,-,-
+2026-11-20-12-17,2,https://web.de/magazine/politik/inland/ministerin-prien-warnt-pauschalkritik-jungen-maennern-42965658,aktuell,zwingend,"Prien, junge Männer",gemischt,text,-
+2026-11-20-12-17,3,https://web.de/magazine/sport/fussball/nations-league/dfb-gegner-nations-league-weltmeister-haaland-42966254,aktuell,naheliegend,"DFB, Haaland",m,bekannt,-
+2026-11-20-12-17,4,https://web.de/magazine/unterhaltung/adel/daenischer-sender-erklaerte-koenigin-margrethe-tot-42954968,aktuell,zwingend,Königin Margrethe,w,text,alt
+2026-11-20-12-17,5,https://web.de/magazine/ratgeber/finanzen-verbraucher/coca-cola-ruft-sprite-zurueck-zucker-42893628,gesetzt,frei,-,-,-,-
+2026-11-20-16-15,1,https://web.de/magazine/wissen/wissenschaft-technik/hormonstoerende-chemikalien-alltagsprodukte-gefahr-42965768,gesetzt,frei,-,-,-,-
+2026-11-20-16-15,2,https://web.de/magazine/politik/inland/mehrheit-vergesellschaftung-42967364,aktuell,frei,Befragte,-,-,-
+2026-11-20-16-15,3,https://web.de/magazine/sport/wintersport/skispringen/skispringen-wellinger-erlebt-debakel-weltcup-auftakt-42967304,aktuell,zwingend,Wellinger,m,bild,-
+2026-11-20-16-15,4,https://web.de/magazine/liebe-partnerschaft/groessten-dealbreaker-singles-42965632,gesetzt,frei,Singles,-,-,-
+2026-11-20-16-15,5,https://web.de/magazine/panorama/menschen-schicksale/jaeger-entdeckt-leiche-wald-name-socke-eingenaeht-42967132,aktuell,zwingend,"Jäger, Leiche",m,text,-
+2026-11-20-20-12,1,https://web.de/magazine/wissen/wissenschaft-technik/giftige-flutwelle-alltagsprodukte-gesundheitsrisiko-42965768,gesetzt,frei,-,-,-,-
+2026-11-20-20-12,2,https://web.de/magazine/unterhaltung/stars/manuela-schwesig-termine-operation-42967820,aktuell,zwingend,Manuela Schwesig,w,bild,-
+2026-11-20-20-12,3,https://web.de/magazine/sport/fussball/bundesliga/bundesliga-live-ticker-bayern-koeln-41292002,aktuell,zwingend,Kane,m,bekannt,-
+2026-11-20-20-12,4,https://web.de/magazine/ratgeber/haustiere/hilfe-hund-hasst-autofahren-42966450,gesetzt,frei,-,-,-,-
+2026-11-20-20-12,5,https://web.de/magazine/panorama/verbrechen-vermisste/funktioniert-haeftling-schreit-hinrichtung-minutenlang-42967086,aktuell,zwingend,Häftling,unklar,-,-

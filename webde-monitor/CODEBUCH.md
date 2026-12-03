@@ -69,3 +69,22 @@ Grundeinheit ist der **Teaser**, nicht die Person.
   ]
 }
 ```
+
+## Nachcodierung (nach Abschluss, ab 03.12.2026)
+
+Codiert wird je Artikel (URL) einmal; der Wert gilt für alle Erhebungen, in denen der Teaser stand. Grundlage: Dachzeile, Headline, Ressort aus der URL sowie die vorhandene Bild-Codierung (Notiz, Hauptperson). Bilder werden nicht neu angesehen.
+
+**themensetzung**
+- `aktuell` – Anlass ist ein konkretes, aktuelles Ereignis (Politik, Krieg, Gipfel, Wahl, Verbrechen/Unglück, Spielergebnis, Tod/Erkrankung/Ereignis bei Prominenten, Rückruf, Unwetterwarnung). Analysen/Interviews/Kommentare zu einem solchen Ereignis zählen mit.
+- `gesetzt` – kein zwingender Ereignisanlass: Ratgeber, Service, Gesundheit/Psychologie, Studien- und Featurethemen, Promi-Geschichten ohne harte Nachricht, Galerien, Kurioses, Rückblicke.
+- `unklar` – nicht entscheidbar.
+
+**bildbindung** (aus Sicht des Textes: Wie frei war die Bildwahl?)
+- `zwingend` – der Text stellt eine bestimmte, benannte Person bzw. ein bestimmtes Paar/Gruppe namentlich in den Mittelpunkt; ein Bild dieser Person(en) ist erwartbar.
+- `naheliegend` – der Text bezieht sich auf ein konkretes Ereignis, eine Institution oder eine Gruppe ohne Einzelperson (z. B. Koalition, DFB-Team, Unfallort); die Bildwahl ist eingeschränkt, aber nicht auf Personen festgelegt.
+- `frei` – allgemeines Thema ohne konkreten Personen-/Ereignisbezug; das Bild ist ein Symbolbild bzw. frei wählbar.
+
+**text_protagonisten** – im Text genannte oder eindeutig bezeichnete Hauptfiguren (Name oder Rolle), sonst `-`.
+**text_geschlecht** – `w`, `m`, `gemischt`, `unklar`, `-` (keine Protagonist*innen).
+**text_geschlecht_quelle** – `text` (grammatisch/inhaltlich markiert, z. B. „Ministerin“, „13-Jährige“, „Witwe“), `bild` (Person im Bild namentlich zugeordnet), `bekannt` (allgemein bekannte öffentliche Person, z. B. Regierungs- oder Staatschefs; transparent markiert), `-`.
+**text_alter** – nur wenn der Text es nahelegt (`jung`, `mittel`, `alt`), sonst `unklar` bzw. `-`.
