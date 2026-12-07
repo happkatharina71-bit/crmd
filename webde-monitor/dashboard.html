@@ -139,7 +139,7 @@ input[type="date"] { font: inherit; font-size: .88rem; padding: 5px 8px; border:
 
   <section aria-labelledby="h-match" id="sec-match">
     <h2 id="h-match">Abgleich – wer klickt, wer ist zu sehen?</h2>
-    <p class="note" style="line-height:1.8">Der Abgleich zeigt die Relation der in den Hero-Bildern sichtbaren Personen mit den aktiv im Hero der mobilen Startseite von WEB.DE klickenden User*innen (Oktober 2026/interne Analytics/nur Kund*innen mit bekanntem Geschlecht bzw. Alter – bei rund 31&nbsp;% der Klicks sind diese Angaben unbekannt). Die beiden Quellen messen Unterschiedliches (wahrgenommene Bildpersonen vs. Kund*innendaten) und sind nicht deckungsgleich.</p>
+    <p class="note" style="line-height:1.8">Der Abgleich zeigt die Relation der in den Hero-Bildern sichtbaren Personen mit den aktiv im Hero der Startseiten von WEB.DE/GMX klickenden User*innen (November 2026/alle Geräte/interne Analytics/nur Kund*innen mit bekanntem Geschlecht bzw. Alter – bei rund 20&nbsp;% der Klicks sind diese Angaben unbekannt). Die Bilder wurden vom 21.10. bis 20.11.2026 erhoben; die Zeiträume decken sich also nicht ganz. Die beiden Quellen messen Unterschiedliches (wahrgenommene Bildpersonen vs. Kund*innendaten) und sind nicht deckungsgleich.</p>
     <div class="panel" id="match"></div>
   </section>
 
@@ -171,11 +171,12 @@ const PIES = [
   { key: 'alter', title: 'Alter', cats: ['jung', 'mittel', 'alt', 'nicht_erkennbar'] },
   { key: 'hautfarbe', title: 'Wahrgenommen als PoC/<i>weiß</i>', cats: ['poc', 'weiss', 'nicht_erkennbar'] },
 ];
-// Referenz Nutzende: Hero-Klicks mobile Startseite, Oktober 2026, nur bekannte Werte
-// (Geschlecht: 516.925 w / 555.919 m; Alter: 20.058 U30 / 660.519 30–59 / 391.188 60+)
+// Referenz Nutzende: Hero-Klicks Startseiten WEB.DE/GMX, alle Geräte, November 2026, nur bekannte Werte
+// (Geschlecht: 432.504 w / 581.582 m, 2.424 neutral nicht berücksichtigt; Alter: 15.705 U30 / 475.006 30–59 / 522.102 60+;
+//  unbekannt: 248.499 bzw. 252.196 von 1.265.009 Klicks)
 const NUTZENDE = {
-  geschlecht: { weiblich: 100 * 516925 / 1072844, maennlich: 100 * 555919 / 1072844 },
-  alter: { jung: 100 * 20058 / 1071765, mittel: 100 * 660519 / 1071765, alt: 100 * 391188 / 1071765 },
+  geschlecht: { weiblich: 100 * 432504 / 1014086, maennlich: 100 * 581582 / 1014086 },
+  alter: { jung: 100 * 15705 / 1012813, mittel: 100 * 475006 / 1012813, alt: 100 * 522102 / 1012813 },
 };
 // Ressort-Gruppen aus dem ersten URL-Pfadteil (nach /magazine/)
 const RESSORT_MAP = { politik: 'Politik', wirtschaft: 'Wirtschaft', sport: 'Sport', unterhaltung: 'Entertainment',
@@ -323,7 +324,7 @@ function render() {
         + `<span></span><span class="note">Bild</span>${bar(b, mColor.bild, `${LABELS[c]}, Bild: ${fmt(b, 0)} %`)}</div>`;
     }).join('') + '</div>';
   };
-  document.getElementById('match').innerHTML = haupt.length ? `<div class="frame-legend"><span style="--c:${mColor.nutz}">Nutzende (Klicks, Okt. 2026)</span><span style="--c:${mColor.bild}">Hauptpersonen im Bild</span></div>`
+  document.getElementById('match').innerHTML = haupt.length ? `<div class="frame-legend"><span style="--c:${mColor.nutz}">Nutzende (Klicks, Nov. 2026)</span><span style="--c:${mColor.bild}">Hauptpersonen im Bild</span></div>`
     + mblock('Geschlecht', 'geschlecht', ['weiblich', 'maennlich'])
     + mblock('Alter', 'alter', ['jung', 'mittel', 'alt']) : '<p class="empty">Keine Personen im gewählten Zeitraum.</p>';
 
