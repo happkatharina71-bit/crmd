@@ -48,15 +48,12 @@ section { display: grid; gap: 12px; }
 input[type="date"] { font: inherit; font-size: .88rem; padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--fg); }
 
 
-.presence { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
-/* Subgrid: Beschriftung, Wert, Zusatz und Punkte stehen in allen Kacheln einer Reihe auf gleicher Höhe */
-.pres { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 10px; padding: 18px 16px; overflow-wrap: anywhere; }
-.pres .lbl { font-size: 1rem; line-height: 1.35; color: var(--fg); }
-.pres .v { font-family: var(--font-head); font-size: 1.15rem; line-height: 1.2; align-self: end; }
-.pres .sub { font-size: .8rem; line-height: 1.4; color: var(--fg-3); }
-.dots { display: flex; gap: 4px; align-self: end; padding-top: 4px; }
-.dots span { width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid var(--p1); background: transparent; position: relative; overflow: hidden; }
-.dots span i { position: absolute; inset: 0 auto 0 0; background: var(--p1); }
+.presence { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.pres { padding: 14px 16px; }
+.pres h3 { font-size: .9rem; margin: 0 0 8px; }
+.pres-row { display: grid; grid-template-columns: 72px 1fr auto; gap: 8px; align-items: center; font-size: .85rem; margin-bottom: 6px; }
+.pres-row .stack { height: 12px; }
+.pres-row .num { text-align: right; white-space: nowrap; }
 
 .pies { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
 .pie { display: grid; gap: 10px; }
@@ -90,7 +87,7 @@ input[type="date"] { font: inherit; font-size: .88rem; padding: 5px 8px; border:
 .stand { font-family: var(--font-head); font-size: 1.25rem; }
 .empty { color: var(--fg-3); padding: 24px 0; text-align: center; }
 .badge { display: inline-block; font-size: .72rem; padding: 1px 7px; border-radius: 99px; border: 1px solid var(--fg-3); color: var(--fg-2); vertical-align: middle; margin-left: 6px; font-family: var(--font-body); font-weight: 500; }
-@media (prefers-reduced-motion: no-preference) { .stack div, .dots i { transition: width .3s; } }
+@media (prefers-reduced-motion: no-preference) { .stack div { transition: width .3s; } }
 </style>
 
 <div class="wrap">
@@ -119,16 +116,16 @@ input[type="date"] { font: inherit; font-size: .88rem; padding: 5px 8px; border:
     <label>bis <input type="date" id="to"></label>
   </div>
 
-  <section aria-labelledby="h-pres">
-    <h2 id="h-pres">Sichtbarkeit – in wie vielen Teasern kommt eine Gruppe vor?</h2>
-    <p class="note">Pro Teaser zählt nur, ob eine Gruppe zu sehen ist, egal wie viele Personen. Beispiel: Ein Teaser mit einer Frau und einem Mann zählt bei Frauen und bei Männern. Deshalb ergeben die Werte zusammen nicht 100 %.</p>
-    <div class="presence" id="presence"></div>
-  </section>
-
   <section aria-labelledby="h-pies">
     <h2 id="h-pies">Anteil – wie stark ist eine Gruppe in den Teasern vertreten?</h2>
     <p class="note">Jeder Teaser mit Personen zählt 1 und wird auf die Personen darin aufgeteilt. Beispiel: Ein Teaser mit einer Frau und einem Mann zählt 0,5 Frau und 0,5 Mann. Ein Teaser mit vier Männern zählt 1 Mann. Die Werte ergeben zusammen 100 %.</p>
     <div class="pies" id="pies"></div>
+  </section>
+
+  <section aria-labelledby="h-pres">
+    <h2 id="h-pres">Sichtbarkeit – in wie vielen Teasern kommt eine Gruppe vor?</h2>
+    <p class="note">Pro Teaser zählt nur, ob eine Gruppe zu sehen ist, egal wie viele Personen. Beispiel: Ein Teaser mit einer Frau und einem Mann zählt bei Frauen und bei Männern. Deshalb ergeben die Werte zusammen nicht 100 %.</p>
+    <div class="presence" id="presence"></div>
   </section>
 
   <section aria-labelledby="h-frame">
@@ -278,17 +275,15 @@ function render() {
   // "x von 5": Teaser mit mindestens einer Person der Gruppe
   const key = (p) => p.run_id + '#' + p.position;
   const groups = [
-    ['Teaser mit Frauen', (p) => p.geschlecht === 'weiblich'], ['Teaser mit Männern', (p) => p.geschlecht === 'maennlich'],
-    ['Teaser mit jungen Menschen (unter&nbsp;30)', (p) => p.alter === 'jung'], ['Teaser mit Menschen mittleren Alters (30–59)', (p) => p.alter === 'mittel'],
-    ['Teaser mit älteren Menschen (60+)', (p) => p.alter === 'alt'],
-    ['Teaser mit PoC', (p) => p.hautfarbe === 'poc'], ['Teaser mit <i>weißen</i> Menschen', (p) => p.hautfarbe === 'weiss'],
+    ['Geschlecht', [['Frauen', (p) => p.geschlecht === 'weiblich'], ['Männer', (p) => p.geschlecht === 'maennlich']]],
+    ['Alter', [['unter 30', (p) => p.alter === 'jung'], ['30–59', (p) => p.alter === 'mittel'], ['60+', (p) => p.alter === 'alt']]],
+    ['Wahrgenommen als PoC/<i>weiß</i>', [['PoC', (p) => p.hautfarbe === 'poc'], ['<i>weiß</i>', (p) => p.hautfarbe === 'weiss']]],
   ];
-  document.getElementById('presence').innerHTML = runs.length ? groups.map(([lbl, f]) => {
+  document.getElementById('presence').innerHTML = runs.length ? groups.map(([title, rows]) => `<div class="panel pres"><h3>${title}</h3>` + rows.map(([lbl, f]) => {
     const n = new Set(persons.filter(f).map(key)).size;
-    const avg = n / runs.length;
-    const dots = [0, 1, 2, 3, 4].map((i) => `<span><i style="width:${Math.max(0, Math.min(1, avg - i)) * 100}%"></i></span>`).join('');
-    return `<div class="panel pres"><div class="lbl">${lbl}</div><div class="v num">${pct(n, teasers.length)} der Teaser</div><div class="sub num">Ø ${fmt(avg)} von 5 pro Erhebung</div><div class="dots" aria-hidden="true">${dots}</div></div>`;
-  }).join('') : '<p class="empty">Keine Daten im gewählten Zeitraum.</p>';
+    const v = teasers.length ? 100 * n / teasers.length : 0;
+    return `<div class="pres-row"><span>${lbl}</span><div class="stack"><div style="width:${v}%;background:var(--p1)" data-tip="${lbl}: in ${fmt(v, 0)} % der Teaser"></div></div><span class="note num">${fmt(v, 0)} % · Ø ${fmt(n / runs.length)} von 5</span></div>`;
+  }).join('') + '</div>').join('') : '<p class="empty">Keine Daten im gewählten Zeitraum.</p>';
 
   // Torten
   const extra = [{ title: 'Teaser mit/ohne Personen', cats: ['mit', 'ohne'],
