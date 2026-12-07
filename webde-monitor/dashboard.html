@@ -318,11 +318,11 @@ function render() {
   const bar = (v, c, tip) => `<div class="stack" style="background:var(--line)"><div style="width:${v}%;background:${c}" data-tip="${tip}"></div></div><span class="note num">${fmt(v, 0)} %</span>`;
   const mblock = (title, field, cats) => {
     const known = haupt.filter((p) => cats.includes(p[field]));
-    return `<div class="frame-group"><h3>${title} <span class="note num" style="font-weight:400">(Bild: ${known.length} Hauptpersonen mit erkennbarem Merkmal, ${haupt.length - known.length} nicht erkennbar)</span></h3>` + cats.map((c) => {
+    return `<div class="frame-group"><h3>${title}</h3>` + cats.map((c) => {
       const b = known.length ? 100 * known.filter((p) => p[field] === c).length / known.length : 0;
       return `<div class="match-row"><span>${LABELS[c]}</span><span class="note">Nutzende</span>${bar(NUTZENDE[field][c], mColor.nutz, `${LABELS[c]}, Nutzende: ${fmt(NUTZENDE[field][c], 0)} %`)}`
         + `<span></span><span class="note">Bild</span>${bar(b, mColor.bild, `${LABELS[c]}, Bild: ${fmt(b, 0)} %`)}</div>`;
-    }).join('') + '</div>';
+    }).join('') + `<p class="note num" style="font-size:.75rem;margin-top:.4rem">Grundlage Bild: ${known.length} Hauptpersonen; ${haupt.length - known.length} weitere ohne erkennbares ${field === 'alter' ? 'Alter' : 'Geschlecht'} nicht mitgezählt.</p></div>`;
   };
   document.getElementById('match').innerHTML = haupt.length ? `<div class="frame-legend"><span style="--c:${mColor.nutz}">Nutzende (Klicks, Nov. 2026)</span><span style="--c:${mColor.bild}">Hauptpersonen im Bild</span></div>`
     + mblock('Geschlecht', 'geschlecht', ['weiblich', 'maennlich'])
